@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="site-version" content="2026-12-30-54">
 <script>
 /* Intro gate: runs before first paint so there is no hero flash.
    No JS / reduced motion => no intro, page content shows immediately.
@@ -596,6 +597,8 @@ try{
   .shop-all{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 4px;color:var(--gold-2);font-size:16px;font-weight:500;border-bottom:1px solid var(--gold)}
   .shop-all:hover{color:var(--gold-3)}
   .new-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .claim-line{font-size:13px;font-weight:500;letter-spacing:.02em;color:var(--gold-2);margin:0}
+  .lb-claim{font-size:15px;font-weight:500;letter-spacing:.02em;color:var(--gold-2);margin:-4px 0 14px}
   .new-badge{align-self:flex-start;display:inline-block;padding:3px 12px;border-radius:999px;background:linear-gradient(135deg,var(--gold-3),var(--gold));color:#33160a;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
   .gal-card.ai-design .gal-tag{display:block;padding-right:52px;line-height:1.7}
   .card.design-card .card-body{position:relative}
@@ -763,6 +766,15 @@ try{
     .hindi-logo{font-size:26px}
   }
   @media (prefers-reduced-motion:reduce){.sheet,.sheet-backdrop,.toast,.insta-banner,.icon-btn{transition:none}.save-btn.pop,.flash-highlight{animation:none}.insta-banner:hover{transform:none}}
+  /* New stock update banner (bottom app bar ke upar) */
+  .stock-banner{position:fixed;left:50%;bottom:calc(104px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,16px);z-index:140;width:min(560px,calc(100vw - 24px));display:flex;align-items:center;gap:12px;padding:12px 14px;background:linear-gradient(135deg,var(--maroon-3),var(--maroon-2));border:1px solid rgba(233,207,143,.65);border-radius:18px;box-shadow:0 18px 44px rgba(0,0,0,.55);opacity:0;pointer-events:none;transition:opacity .3s ease,transform .3s ease}
+  .stock-banner[hidden]{display:none}
+  .stock-banner.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+  .stock-banner p{flex:1;margin:0;font-size:15.5px;font-weight:600;color:var(--gold-2)}
+  .stock-refresh{flex:0 0 auto;min-height:44px;padding:9px 18px;border:0;border-radius:999px;background:linear-gradient(135deg,var(--gold-3),var(--gold) 60%,#a97f2e);color:#33160a;font-family:inherit;font-size:14.5px;font-weight:600;cursor:pointer}
+  .stock-close{flex:0 0 auto;width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:var(--ivory-dim);font-size:16px;cursor:pointer}
+  @media (max-width:680px){.stock-banner{bottom:calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}}
+  @media (prefers-reduced-motion:reduce){.stock-banner{transition:none}}
 </style>
 </head>
 <body>
@@ -842,6 +854,58 @@ try{
         <a class="shop-all" href="#asli-designs">Shop all <span aria-hidden="true">→</span></a>
       </div>
       <div class="new-grid">
+        <article class="gal-card ai-design">
+          <button class="ph" type="button" data-lb="media/554935b52b9c.jpg" data-title="Design 53 · Anti-Tarnish Jaali Pendant" data-claim="Long lasting · Waterproof · Sweat proof" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2053%20%28Anti-Tarnish%20Jaali%20Pendant%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 53 bada karke dekhein"><img src="media/554935b52b9c.jpg" alt="Jaali work wala chowkor (square) gold-tone anti-tarnish pendant stone border aur rope chain ke saath maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-position:50% 68%"></button>
+          <div class="gal-body"><span class="new-badge">New</span><span class="gal-tag">Design 53 · AI Photo</span><h3>Anti-Tarnish Jaali Pendant</h3>
+            <p class="claim-line">Long lasting · Waterproof · Sweat proof</p>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2053%20%28Anti-Tarnish%20Jaali%20Pendant%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
+        <article class="gal-card ai-design">
+          <button class="ph" type="button" data-lb="media/332595cab6d6.jpg" data-title="Design 54 · Anti-Tarnish Oval Pendant" data-claim="Long lasting · Waterproof · Sweat proof" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2054%20%28Anti-Tarnish%20Oval%20Pendant%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 54 bada karke dekhein"><img src="media/332595cab6d6.jpg" alt="Bade ande-aakar (oval) chamakdaar stone wala gold-tone anti-tarnish pendant patli chain ke saath maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-position:50% 68%"></button>
+          <div class="gal-body"><span class="new-badge">New</span><span class="gal-tag">Design 54 · AI Photo</span><h3>Anti-Tarnish Oval Pendant</h3>
+            <p class="claim-line">Long lasting · Waterproof · Sweat proof</p>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2054%20%28Anti-Tarnish%20Oval%20Pendant%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
+        <article class="gal-card ai-design">
+          <button class="ph" type="button" data-lb="media/706aa32f9ae9.jpg" data-title="Design 52 · Peacock Jada Billa" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2052%20%28Peacock%20Jada%20Billa%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 52 bada karke dekhein"><img src="media/706aa32f9ae9.jpg" alt="Mor (peacock) design wala gold-tone jada billa gulabi stone, chamakdaar stone work aur moti latkan wali jhumki ke saath maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-position:50% 48%"></button>
+          <div class="gal-body"><span class="new-badge">New</span><span class="gal-tag">Design 52 · AI Photo</span><h3>Peacock Jada Billa</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2052%20%28Peacock%20Jada%20Billa%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
+        <article class="gal-card ai-design">
+          <button class="ph" type="button" data-lb="media/21ee06a804dd.jpg" data-title="Design 49 · Teardrop Mangalsutra" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2049%20%28Teardrop%20Mangalsutra%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 49 bada karke dekhein"><img src="media/21ee06a804dd.jpg" alt="Boond (teardrop) shape wale gold-tone pendant aur chamakdaar stone wala mangalsutra kale moti wali chain ke saath maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-position:50% 72%"></button>
+          <div class="gal-body"><span class="new-badge">New</span><span class="gal-tag">Design 49 · AI Photo</span><h3>Teardrop Mangalsutra</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2049%20%28Teardrop%20Mangalsutra%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
+        <article class="gal-card ai-design">
+          <button class="ph" type="button" data-lb="media/04eaa0f21893.jpg" data-title="Design 50 · Square Stone Mangalsutra" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2050%20%28Square%20Stone%20Mangalsutra%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 50 bada karke dekhein"><img src="media/04eaa0f21893.jpg" alt="Chowkor (square) stone pendant wala mangalsutra kale moti wali chain ke saath maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-position:50% 64%"></button>
+          <div class="gal-body"><span class="new-badge">New</span><span class="gal-tag">Design 50 · AI Photo</span><h3>Square Stone Mangalsutra</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2050%20%28Square%20Stone%20Mangalsutra%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
+        <article class="gal-card ai-design">
+          <button class="ph" type="button" data-lb="media/aa470b38c2c5.jpg" data-title="Design 51 · Double Ring Mangalsutra" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2051%20%28Double%20Ring%20Mangalsutra%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 51 bada karke dekhein"><img src="media/aa470b38c2c5.jpg" alt="Do jude hue gol ring (double ring) pendant wala mangalsutra kale moti wali chain ke saath maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-position:50% 74%"></button>
+          <div class="gal-body"><span class="new-badge">New</span><span class="gal-tag">Design 51 · AI Photo</span><h3>Double Ring Mangalsutra</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2051%20%28Double%20Ring%20Mangalsutra%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
+        <article class="gal-card ai-design">
+          <button class="ph" type="button" data-lb="media/76f097dd41d7.jpg" data-title="Design 45 · Flower Pearl Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2045%20%28Flower%20Pearl%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 45 bada karke dekhein"><img src="media/76f097dd41d7.jpg" alt="Phool (flower) design wala gold-tone necklace set moti (pearl) centre aur matching earrings ke saath maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-fit:contain;background:#52000f"></button>
+          <div class="gal-body"><span class="new-badge">New</span><span class="gal-tag">Design 45 · AI Photo</span><h3>Flower Pearl Necklace Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2045%20%28Flower%20Pearl%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
+        <article class="gal-card ai-design">
+          <button class="ph" type="button" data-lb="media/bba53d965e32.jpg" data-title="Design 46 · Round CZ Studs" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2046%20%28Round%20CZ%20Studs%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 46 bada karke dekhein"><img src="media/bba53d965e32.jpg" alt="Gol (round) CZ stone wale gold-tone stud earrings maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="new-badge">New</span><span class="gal-tag">Design 46 · AI Photo</span><h3>Round CZ Studs</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2046%20%28Round%20CZ%20Studs%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
+        <article class="gal-card ai-design">
+          <button class="ph" type="button" data-lb="media/f9a86810b453.jpg" data-title="Design 47 · Daily Wear Jhumki" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2047%20%28Daily%20Wear%20Jhumki%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 47 bada karke dekhein"><img src="media/f9a86810b453.jpg" alt="Triangle stone top wali chhoti gold-tone jhumki roz ke pehnaave ke liye maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="new-badge">New</span><span class="gal-tag">Design 47 · AI Photo</span><h3>Daily Wear Jhumki</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2047%20%28Daily%20Wear%20Jhumki%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
+        <article class="gal-card ai-design">
+          <button class="ph" type="button" data-lb="media/f3205021ae6c.jpg" data-title="Design 48 · Stone Pendant Mangalsutra" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2048%20%28Stone%20Pendant%20Mangalsutra%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 48 bada karke dekhein"><img src="media/f3205021ae6c.jpg" alt="Kale moti aur chamakdaar stone pendant wala mangalsutra maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-position:50% 70%"></button>
+          <div class="gal-body"><span class="new-badge">New</span><span class="gal-tag">Design 48 · AI Photo</span><h3>Stone Pendant Mangalsutra</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2048%20%28Stone%20Pendant%20Mangalsutra%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
         <article class="gal-card ai-design">
           <button class="ph" type="button" data-lb="media/44b11d23cf54.jpg" data-title="Design 44 · Pearl Ear Chain" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2044%20%28Pearl%20Ear%20Chain%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 44 bada karke dekhein"><img src="media/44b11d23cf54.jpg" alt="Moti (pearl) latkan wali gold-tone ear chain (sahara) ki jodi maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-fit:contain;background:#52000f"></button>
           <div class="gal-body"><span class="new-badge">New</span><span class="gal-tag">Design 44 · AI Photo</span><h3>Pearl Ear Chain</h3>
@@ -932,6 +996,7 @@ try{
         <a class="cat-card reveal" href="#collection" data-goto-filter="earrings"><span class="cat-word" aria-hidden="true">JHUMKE</span><span class="ph"><img src="media/a432fcadd4b9.jpg" alt="Gold-tone earrings" loading="lazy" decoding="async"></span><span class="cat-body"><b>Jhumke</b><span>Traditional se trendy tak</span></span></a>
         <a class="cat-card reveal" href="#collection" data-goto-filter="mangalsutra"><span class="cat-word long" aria-hidden="true">MANGALSUTRA</span><span class="ph"><img src="media/c5993fab895d.jpg" alt="Kale moti wale mangalsutra designs" loading="lazy" decoding="async"></span><span class="cat-body"><b>Mangalsutra</b><span>Roz ke pehnaave ke liye</span></span></a>
         <a class="cat-card reveal" href="#collection" data-goto-filter="hair"><span class="cat-word" aria-hidden="true">SAHARA</span><span class="ph"><img src="media/44b11d23cf54.jpg" alt="Moti (pearl) latkan wali gold-tone ear chain (sahara) ki jodi maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-fit:contain;background:#52000f"></span><span class="cat-body"><b>Hair Accessories</b><span>Pearl ear chain (sahara) designs</span></span></a>
+        <a class="cat-card reveal" href="#collection" data-goto-filter="anti-tarnish"><span class="cat-word long" aria-hidden="true">ANTI-TARNISH</span><span class="ph"><img src="media/554935b52b9c.jpg" alt="Jaali work wala chowkor (square) gold-tone anti-tarnish pendant stone border aur rope chain ke saath maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-position:50% 68%"></span><span class="cat-body"><b>Anti-Tarnish</b><span>Long lasting neckpiece designs</span></span></a>
       </div>
     </div>
   </section>
@@ -995,6 +1060,7 @@ try{
         <button class="chip" data-filter="earrings" aria-pressed="false">Jhumke</button>
         <button class="chip" data-filter="mangalsutra" aria-pressed="false">Mangalsutra</button>
         <button class="chip" data-filter="hair" aria-pressed="false">Hair Accessories</button>
+        <button class="chip" data-filter="anti-tarnish" aria-pressed="false">Anti-Tarnish</button>
       </div>
       <div class="cards" id="cards">
         <article class="card reveal" data-cat="ad sets">
@@ -1002,6 +1068,12 @@ try{
           <div class="card-body"><span class="tag">Sparkle With Grace</span><h3>American Diamond Sets</h3>
             <p>Necklace ke saath matching earrings aur tika — mint colour jaise soft shades me bhi.</p>
             <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20American%20diamond%20necklace%20sets%20dekhne%20hain.%20Photo%20wala%20Design%2026%20%28Double-Layer%20AD%20Set%29%20pasand%20aaya%20hai%2C%20iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Price Poochhein</a></div>
+        </article>
+        <article class="card reveal design-card" data-cat="ad sets">
+          <div class="ph"><img src="media/76f097dd41d7.jpg" alt="Phool (flower) design wala gold-tone necklace set moti (pearl) centre aur matching earrings ke saath maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-fit:contain;background:#52000f"></div>
+          <div class="card-body"><span class="tag">Design 45 · AI Photo</span><h3>Flower Pearl Necklace Set</h3>
+            <p>Phool (flower) design wala necklace set, har phool ke beech moti (pearl) — matching earrings ke saath.</p>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2045%20%28Flower%20Pearl%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
         </article>
         <article class="card reveal" data-cat="kundan sets">
           <div class="ph"><img src="media/db3e9a96cf2e.jpg" alt="Turquoise stone choker set with matching earrings at Kanak Jewels" loading="lazy" decoding="async"></div>
@@ -1028,10 +1100,10 @@ try{
             <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20rings%20ke%20designs%20dekhne%20hain.%20Photo%20wali%20Statement%20Ring%20%28mint-green%20stone%20wali%29%20pasand%20aayi%20hai%2C%20iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Price Poochhein</a></div>
         </article>
         <article class="card reveal" data-cat="bangles">
-          <div class="ph"><img src="media/8240fa2ea95e.jpg" alt="Gold-tone bangles held in hand at Kanak Jewels" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="media/0cfd36d2dc9b.jpg" alt="Bangles — gold-tone bangles on maroon display" loading="lazy" decoding="async"></div>
           <div class="card-body"><span class="tag">Har Outfit Ke Liye</span><h3>Bangles &amp; Bracelets</h3>
             <p>Gold-tone, kundan aur stone-work bangles ke saath bracelets — har size aur har occasion ke options.</p>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20bangles%20aur%20bracelets%20dekhne%20hain.%20Photo%20wala%20Design%2034%20%28Gold-Tone%20Bangles%29%20pasand%20aaya%20hai%2C%20iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Price Poochhein</a></div>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20bangles%20aur%20bracelets%20dekhne%20hain.%20Photo%20wale%20Bangles%20design%20pasand%20aaye%20hain%2C%20inka%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Price Poochhein</a></div>
         </article>
         <article class="card reveal design-card" data-cat="bangles">
           <div class="ph"><img src="media/51474191eff5.jpg" alt="Slim jaali work wali gold-tone bangles ki jodi maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async"></div>
@@ -1087,11 +1159,29 @@ try{
             <p>Moti (pearl) latkan wali ear chain (sahara) ki jodi — jhumkon ke saath shaadi-tyohar look ke liye.</p>
             <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2044%20%28Pearl%20Ear%20Chain%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
         </article>
+        <article class="card reveal design-card" data-cat="hair">
+          <div class="ph"><img src="media/706aa32f9ae9.jpg" alt="Mor (peacock) design wala gold-tone jada billa gulabi stone, chamakdaar stone work aur moti latkan wali jhumki ke saath maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-position:50% 48%"></div>
+          <div class="card-body"><span class="tag">Design 52 · AI Photo</span><h3>Peacock Jada Billa</h3>
+            <p>Mor (peacock) design wala jada billa gulabi stone aur moti latkan ke saath — jooda (bun) aur shaadi-tyohar look ke liye.</p>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2052%20%28Peacock%20Jada%20Billa%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
         <article class="card reveal" data-cat="earrings">
           <div class="ph"><img src="media/a432fcadd4b9.jpg" alt="Gold-tone earrings held in hand at Kanak Jewels" loading="lazy" decoding="async"></div>
           <div class="card-body"><span class="tag">Traditional To Trendy</span><h3>Jhumke &amp; Danglers</h3>
             <p>Traditional jhumke, chandelier earrings aur silver replica danglers — har dress ke saath perfect pair.</p>
             <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20jhumke%20aur%20dangler%20earrings%20dekhne%20hain.%20Photo%20wala%20Design%2027%20%28Gold-Tone%20Earrings%29%20pasand%20aaya%20hai%2C%20iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Price Poochhein</a></div>
+        </article>
+        <article class="card reveal design-card" data-cat="earrings">
+          <div class="ph"><img src="media/bba53d965e32.jpg" alt="Gol (round) CZ stone wale gold-tone stud earrings maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async"></div>
+          <div class="card-body"><span class="tag">Design 46 · AI Photo</span><h3>Round CZ Studs</h3>
+            <p>Gol (round) CZ stone wale studs — party aur roz ke pehnaave, dono ke liye chamakdaar.</p>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2046%20%28Round%20CZ%20Studs%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
+        <article class="card reveal design-card" data-cat="earrings">
+          <div class="ph"><img src="media/f9a86810b453.jpg" alt="Triangle stone top wali chhoti gold-tone jhumki roz ke pehnaave ke liye maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async"></div>
+          <div class="card-body"><span class="tag">Design 47 · AI Photo</span><h3>Daily Wear Jhumki</h3>
+            <p>Halki chhoti jhumki stone work ke saath — roz ke pehnaave (daily wear) ke liye perfect.</p>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2047%20%28Daily%20Wear%20Jhumki%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
         </article>
         <article class="card reveal" data-cat="ad sets">
           <div class="ph"><img src="media/424a07b418cc.jpg" alt="American diamond pendant necklace set with matching earrings at Kanak Jewels" loading="lazy" decoding="async"></div>
@@ -1105,6 +1195,44 @@ try{
             <p>Kale moti wale mangalsutra designs — traditional aur halke, roz ke pehnaave ke liye.</p>
             <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20mangalsutra%20designs%20dekhne%20hain.%20Photo%20wale%20Mangalsutra%20Designs%20pasand%20aaye%20hain%2C%20inka%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Price Poochhein</a></div>
         </article>
+        <article class="card reveal design-card" data-cat="mangalsutra">
+          <div class="ph"><img src="media/f3205021ae6c.jpg" alt="Kale moti aur chamakdaar stone pendant wala mangalsutra maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-position:50% 70%"></div>
+          <div class="card-body"><span class="tag">Design 48 · AI Photo</span><h3>Stone Pendant Mangalsutra</h3>
+            <p>Kale moti wali chain me chamakdaar stone pendant — roz ke pehnaave ke liye sundar mangalsutra.</p>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2048%20%28Stone%20Pendant%20Mangalsutra%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
+        <article class="card reveal design-card" data-cat="mangalsutra">
+          <div class="ph"><img src="media/21ee06a804dd.jpg" alt="Boond (teardrop) shape wale gold-tone pendant aur chamakdaar stone wala mangalsutra kale moti wali chain ke saath maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-position:50% 72%"></div>
+          <div class="card-body"><span class="tag">Design 49 · AI Photo</span><h3>Teardrop Mangalsutra</h3>
+            <p>Boond (teardrop) shape wala gold-tone pendant chamakdaar stone ke saath, kale moti wali chain par — roz ke pehnaave ke liye.</p>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2049%20%28Teardrop%20Mangalsutra%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
+        <article class="card reveal design-card" data-cat="mangalsutra">
+          <div class="ph"><img src="media/04eaa0f21893.jpg" alt="Chowkor (square) stone pendant wala mangalsutra kale moti wali chain ke saath maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-position:50% 64%"></div>
+          <div class="card-body"><span class="tag">Design 50 · AI Photo</span><h3>Square Stone Mangalsutra</h3>
+            <p>Chowkor (square) stone pendant kale moti wali chain par — modern look wala mangalsutra roz ke pehnaave ke liye.</p>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2050%20%28Square%20Stone%20Mangalsutra%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
+        <article class="card reveal design-card" data-cat="mangalsutra">
+          <div class="ph"><img src="media/aa470b38c2c5.jpg" alt="Do jude hue gol ring (double ring) pendant wala mangalsutra kale moti wali chain ke saath maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-position:50% 74%"></div>
+          <div class="card-body"><span class="tag">Design 51 · AI Photo</span><h3>Double Ring Mangalsutra</h3>
+            <p>Do jude hue gol ring (double ring) wala pendant stone work ke saath, kale moti wali chain par — roz ke pehnaave ke liye.</p>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2051%20%28Double%20Ring%20Mangalsutra%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
+        <article class="card reveal design-card" data-cat="anti-tarnish">
+          <div class="ph"><img src="media/554935b52b9c.jpg" alt="Jaali work wala chowkor (square) gold-tone anti-tarnish pendant stone border aur rope chain ke saath maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-position:50% 68%"></div>
+          <div class="card-body"><span class="tag">Design 53 · AI Photo</span><h3>Anti-Tarnish Jaali Pendant</h3>
+            <p>Jaali work wala chowkor (square) pendant stone border ke saath, rope chain par — anti-tarnish neckpiece roz ke pehnaave ke liye.</p>
+            <p class="claim-line">Long lasting · Waterproof · Sweat proof</p>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2053%20%28Anti-Tarnish%20Jaali%20Pendant%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
+        <article class="card reveal design-card" data-cat="anti-tarnish">
+          <div class="ph"><img src="media/332595cab6d6.jpg" alt="Bade ande-aakar (oval) chamakdaar stone wala gold-tone anti-tarnish pendant patli chain ke saath maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-position:50% 68%"></div>
+          <div class="card-body"><span class="tag">Design 54 · AI Photo</span><h3>Anti-Tarnish Oval Pendant</h3>
+            <p>Bada ande-aakar (oval) chamakdaar stone wala pendant gold-tone frame me, patli chain par — anti-tarnish neckpiece.</p>
+            <p class="claim-line">Long lasting · Waterproof · Sweat proof</p>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2054%20%28Anti-Tarnish%20Oval%20Pendant%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
       </div>
     </div>
   </section>
@@ -1117,6 +1245,58 @@ try{
         <p>Zyadaatar photos hamari dukaan ke asli designs ki hain; jin designs par “AI Photo” likha hai, unki premium photo AI-generated hai. Jo design pasand aaye, us par tap karke bada dekhein aur WhatsApp par usi design number se enquiry karein.</p>
       </div>
       <div class="gal-grid">
+        <article class="gal-card ai-design">
+          <button class="ph" type="button" data-lb="media/554935b52b9c.jpg" data-title="Design 53 · Anti-Tarnish Jaali Pendant" data-claim="Long lasting · Waterproof · Sweat proof" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2053%20%28Anti-Tarnish%20Jaali%20Pendant%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 53 bada karke dekhein"><img src="media/554935b52b9c.jpg" alt="Jaali work wala chowkor (square) gold-tone anti-tarnish pendant stone border aur rope chain ke saath maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-position:50% 68%"></button>
+          <div class="gal-body"><span class="gal-tag">Design 53 · AI Photo</span><h3>Anti-Tarnish Jaali Pendant</h3>
+            <p class="claim-line">Long lasting · Waterproof · Sweat proof</p>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2053%20%28Anti-Tarnish%20Jaali%20Pendant%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
+        <article class="gal-card ai-design">
+          <button class="ph" type="button" data-lb="media/332595cab6d6.jpg" data-title="Design 54 · Anti-Tarnish Oval Pendant" data-claim="Long lasting · Waterproof · Sweat proof" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2054%20%28Anti-Tarnish%20Oval%20Pendant%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 54 bada karke dekhein"><img src="media/332595cab6d6.jpg" alt="Bade ande-aakar (oval) chamakdaar stone wala gold-tone anti-tarnish pendant patli chain ke saath maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-position:50% 68%"></button>
+          <div class="gal-body"><span class="gal-tag">Design 54 · AI Photo</span><h3>Anti-Tarnish Oval Pendant</h3>
+            <p class="claim-line">Long lasting · Waterproof · Sweat proof</p>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2054%20%28Anti-Tarnish%20Oval%20Pendant%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
+        <article class="gal-card ai-design">
+          <button class="ph" type="button" data-lb="media/706aa32f9ae9.jpg" data-title="Design 52 · Peacock Jada Billa" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2052%20%28Peacock%20Jada%20Billa%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 52 bada karke dekhein"><img src="media/706aa32f9ae9.jpg" alt="Mor (peacock) design wala gold-tone jada billa gulabi stone, chamakdaar stone work aur moti latkan wali jhumki ke saath maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-position:50% 48%"></button>
+          <div class="gal-body"><span class="gal-tag">Design 52 · AI Photo</span><h3>Peacock Jada Billa</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2052%20%28Peacock%20Jada%20Billa%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
+        <article class="gal-card ai-design">
+          <button class="ph" type="button" data-lb="media/21ee06a804dd.jpg" data-title="Design 49 · Teardrop Mangalsutra" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2049%20%28Teardrop%20Mangalsutra%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 49 bada karke dekhein"><img src="media/21ee06a804dd.jpg" alt="Boond (teardrop) shape wale gold-tone pendant aur chamakdaar stone wala mangalsutra kale moti wali chain ke saath maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-position:50% 72%"></button>
+          <div class="gal-body"><span class="gal-tag">Design 49 · AI Photo</span><h3>Teardrop Mangalsutra</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2049%20%28Teardrop%20Mangalsutra%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
+        <article class="gal-card ai-design">
+          <button class="ph" type="button" data-lb="media/04eaa0f21893.jpg" data-title="Design 50 · Square Stone Mangalsutra" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2050%20%28Square%20Stone%20Mangalsutra%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 50 bada karke dekhein"><img src="media/04eaa0f21893.jpg" alt="Chowkor (square) stone pendant wala mangalsutra kale moti wali chain ke saath maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-position:50% 64%"></button>
+          <div class="gal-body"><span class="gal-tag">Design 50 · AI Photo</span><h3>Square Stone Mangalsutra</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2050%20%28Square%20Stone%20Mangalsutra%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
+        <article class="gal-card ai-design">
+          <button class="ph" type="button" data-lb="media/aa470b38c2c5.jpg" data-title="Design 51 · Double Ring Mangalsutra" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2051%20%28Double%20Ring%20Mangalsutra%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 51 bada karke dekhein"><img src="media/aa470b38c2c5.jpg" alt="Do jude hue gol ring (double ring) pendant wala mangalsutra kale moti wali chain ke saath maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-position:50% 74%"></button>
+          <div class="gal-body"><span class="gal-tag">Design 51 · AI Photo</span><h3>Double Ring Mangalsutra</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2051%20%28Double%20Ring%20Mangalsutra%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
+        <article class="gal-card ai-design">
+          <button class="ph" type="button" data-lb="media/76f097dd41d7.jpg" data-title="Design 45 · Flower Pearl Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2045%20%28Flower%20Pearl%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 45 bada karke dekhein"><img src="media/76f097dd41d7.jpg" alt="Phool (flower) design wala gold-tone necklace set moti (pearl) centre aur matching earrings ke saath maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-fit:contain;background:#52000f"></button>
+          <div class="gal-body"><span class="gal-tag">Design 45 · AI Photo</span><h3>Flower Pearl Necklace Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2045%20%28Flower%20Pearl%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
+        <article class="gal-card ai-design">
+          <button class="ph" type="button" data-lb="media/bba53d965e32.jpg" data-title="Design 46 · Round CZ Studs" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2046%20%28Round%20CZ%20Studs%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 46 bada karke dekhein"><img src="media/bba53d965e32.jpg" alt="Gol (round) CZ stone wale gold-tone stud earrings maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 46 · AI Photo</span><h3>Round CZ Studs</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2046%20%28Round%20CZ%20Studs%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
+        <article class="gal-card ai-design">
+          <button class="ph" type="button" data-lb="media/f9a86810b453.jpg" data-title="Design 47 · Daily Wear Jhumki" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2047%20%28Daily%20Wear%20Jhumki%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 47 bada karke dekhein"><img src="media/f9a86810b453.jpg" alt="Triangle stone top wali chhoti gold-tone jhumki roz ke pehnaave ke liye maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 47 · AI Photo</span><h3>Daily Wear Jhumki</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2047%20%28Daily%20Wear%20Jhumki%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
+        <article class="gal-card ai-design">
+          <button class="ph" type="button" data-lb="media/f3205021ae6c.jpg" data-title="Design 48 · Stone Pendant Mangalsutra" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2048%20%28Stone%20Pendant%20Mangalsutra%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 48 bada karke dekhein"><img src="media/f3205021ae6c.jpg" alt="Kale moti aur chamakdaar stone pendant wala mangalsutra maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-position:50% 70%"></button>
+          <div class="gal-body"><span class="gal-tag">Design 48 · AI Photo</span><h3>Stone Pendant Mangalsutra</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2048%20%28Stone%20Pendant%20Mangalsutra%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par price poochhein</a></div>
+        </article>
         <article class="gal-card ai-design">
           <button class="ph" type="button" data-lb="media/44b11d23cf54.jpg" data-title="Design 44 · Pearl Ear Chain" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2044%20%28Pearl%20Ear%20Chain%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 44 bada karke dekhein"><img src="media/44b11d23cf54.jpg" alt="Moti (pearl) latkan wali gold-tone ear chain (sahara) ki jodi maroon background par — Kanak Jewels, AI photo" loading="lazy" decoding="async" style="object-fit:contain;background:#52000f"></button>
           <div class="gal-body"><span class="gal-tag">Design 44 · AI Photo</span><h3>Pearl Ear Chain</h3>
@@ -1591,6 +1771,7 @@ try{
     <button class="sheet-row" type="button" data-shop-filter="earrings"><span><b>Jhumke</b><small>Traditional se trendy tak</small></span><span class="arr" aria-hidden="true">→</span></button>
     <button class="sheet-row" type="button" data-shop-filter="mangalsutra"><span><b>Mangalsutra</b><small>Roz ke pehnaave ke liye</small></span><span class="arr" aria-hidden="true">→</span></button>
     <button class="sheet-row" type="button" data-shop-filter="hair"><span><b>Hair Accessories</b><small>Pearl ear chain (sahara) designs</small></span><span class="arr" aria-hidden="true">→</span></button>
+    <button class="sheet-row" type="button" data-shop-filter="anti-tarnish"><span><b>Anti-Tarnish</b><small>Long lasting neckpiece designs</small></span><span class="arr" aria-hidden="true">→</span></button>
 </section>
 
 <section class="sheet menu-sheet" id="menuSheet" role="dialog" aria-modal="true" aria-label="Menu" hidden>
@@ -1639,11 +1820,18 @@ try{
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+<div class="stock-banner" id="stockBanner" role="status" aria-live="polite" hidden>
+  <p>New stock add hua hai</p>
+  <button class="stock-refresh" id="stockRefresh" type="button">Refresh karo</button>
+  <button class="stock-close" id="stockClose" type="button" aria-label="Banner band karein">✕</button>
+</div>
+
 <div id="lightbox" role="dialog" aria-modal="true" aria-label="Design bada karke dekhein">
   <button class="lb-close" type="button" aria-label="Band karein">✕</button>
   <div class="lb-in">
     <img id="lbImg" src="media/d00599d69328.jpg" alt="">
     <div class="lb-title" id="lbTitle"></div>
+    <div class="lb-claim" id="lbClaim" hidden></div>
     <div class="lb-row">
       <a class="btn btn-wa" id="lbWa" href="#" target="_blank" rel="noopener">WhatsApp par Enquiry Karein</a>
       <button class="btn btn-ghost" id="lbBack" type="button">Wapas Gallery</button>
@@ -1783,13 +1971,15 @@ try{
   /* ---- Gallery lightbox + video play only on screen ---- */
   (function(){
     var lb=document.getElementById('lightbox'),img=document.getElementById('lbImg'),
-        title=document.getElementById('lbTitle'),waBtn=document.getElementById('lbWa');
+        title=document.getElementById('lbTitle'),waBtn=document.getElementById('lbWa'),claim=document.getElementById('lbClaim');
     function close(){lb.classList.remove('open');document.body.style.overflow='';}
     document.querySelectorAll('[data-lb]').forEach(function(btn){
       btn.addEventListener('click',function(){
         img.src=btn.getAttribute('data-lb');
         img.alt=btn.getAttribute('data-title');
         title.textContent=btn.getAttribute('data-title');
+        var c=btn.getAttribute('data-claim');
+        if(claim){claim.textContent=c||'';claim.hidden=!c;}
         waBtn.href=btn.getAttribute('data-wa');
         lb.classList.add('open');document.body.style.overflow='hidden';
       });
@@ -2035,13 +2225,15 @@ try{
       var d={num:m[1],name:h.textContent.trim(),img:img?img.getAttribute('src'):'',card:card};
       designs.push(d);byNum[d.num]=d;
     });
-    var synonyms={temple:'bridal mandir',mint:'hara green pastel',emerald:'hara green',pink:'gulabi',pearl:'moti',bangles:'choodi choodiyan kada',earrings:'jhumke jhumka dangler',pendant:'locket chain',choker:'gala',oxidised:'oxidized antique',turquoise:'firozi neela',pastel:'halka soft',teardrop:'boond'};
+    var synonyms={temple:'bridal mandir',mint:'hara green pastel',emerald:'hara green',pink:'gulabi',pearl:'moti',bangles:'choodi choodiyan kada',earrings:'jhumke jhumka dangler',pendant:'locket chain',choker:'gala',oxidised:'oxidized antique',turquoise:'firozi neela',pastel:'halka soft',teardrop:'boond',flower:'phool',studs:'tops earrings jhumke',jhumki:'jhumke earrings daily wear',mangalsutra:'kala moti roz'};
     function keywords(d){
       var k=('design '+d.num+' '+d.name).toLowerCase();
       Object.keys(synonyms).forEach(function(w){if(k.indexOf(w)!==-1)k+=' '+synonyms[w];});
       if(/temple|bridal/.test(k))k+=' shaadi dulhan';
       if(/bangle|kada|bracelet/.test(k))k+=' bangle bangles kada bracelet choodi choodiyan';
       if(/ear chain/.test(k))k+=' sahara hair accessories kaan chain';
+      if(/jada billa|peacock/.test(k))k+=' hair accessories baal jooda mor';
+      if(/anti-tarnish/.test(k))k+=' anti tarnish neckpiece necklace chain waterproof sweat proof long lasting';
       if(/\bad\b|american diamond/.test(k))k+=' american diamond';
       return k;
     }
@@ -2064,7 +2256,8 @@ try{
       {label:'Category',name:'Jhumke & Earrings',img:'media/a432fcadd4b9.jpg',filter:'earrings',kw:'jhumke jhumka earrings dangler'},
       {label:'Category',name:'Kundan',img:'media/6579a118ef84.jpg',filter:'kundan',kw:'kundan tiyani'},
       {label:'Category',name:'Bridal Sets',img:'media/1fefad56c02b.jpg',filter:'bridal',kw:'bridal shaadi dulhan temple'},
-      {label:'Category',name:'Hair Accessories',img:'media/44b11d23cf54.jpg',filter:'hair',kw:'hair accessories sahara ear chain pearl moti'}
+      {label:'Category',name:'Hair Accessories',img:'media/44b11d23cf54.jpg',filter:'hair',kw:'hair accessories sahara ear chain pearl moti'},
+      {label:'Category',name:'Anti-Tarnish',img:'media/554935b52b9c.jpg',filter:'anti-tarnish',kw:'anti tarnish neckpiece necklace pendant waterproof sweat proof long lasting'}
     ];
     function renderResults(q){
       q=(q||'').trim().toLowerCase().replace(/^design\s*/,'');
@@ -2192,6 +2385,48 @@ try{
     syncHearts();renderSaved();
   })();
 
+})();
+</script>
+<script>
+/* New stock check: server par naya site-version mile to refresh banner dikhao.
+   Har 60 second me aur page wapas focus hone par bina cache ke check hota hai.
+   Fetch fail ho to chup raho — koi error nahi dikhta. */
+(function(){
+  var meta=document.querySelector('meta[name="site-version"]');
+  var current=meta?meta.getAttribute('content'):'';
+  var banner=document.getElementById('stockBanner');
+  if(!current||!banner||!window.fetch)return;
+  var latestSeen='',dismissedFor='',checking=false;
+  function showBanner(){
+    if(banner.classList.contains('show'))return;
+    banner.hidden=false;
+    requestAnimationFrame(function(){banner.classList.add('show');});
+  }
+  function checkVersion(){
+    if(checking||document.hidden)return;
+    checking=true;
+    fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})
+      .then(function(r){return r.ok?r.text():'';})
+      .then(function(html){
+        var m=html.match(/<meta[^>]+name=["']site-version["'][^>]*content=["']([^"']+)["']/i)
+             ||html.match(/<meta[^>]+content=["']([^"']+)["'][^>]*name=["']site-version["']/i);
+        if(m&&m[1]&&m[1]!==current){
+          latestSeen=m[1];
+          if(latestSeen!==dismissedFor)showBanner();
+        }
+      })
+      .catch(function(){})
+      .then(function(){checking=false;});
+  }
+  document.getElementById('stockRefresh').addEventListener('click',function(){location.reload();});
+  document.getElementById('stockClose').addEventListener('click',function(){
+    dismissedFor=latestSeen;
+    banner.classList.remove('show');
+    banner.hidden=true;
+  });
+  setInterval(checkVersion,60000);
+  document.addEventListener('visibilitychange',function(){if(!document.hidden)checkVersion();});
+  window.addEventListener('focus',checkVersion);
 })();
 </script>
 </body>
