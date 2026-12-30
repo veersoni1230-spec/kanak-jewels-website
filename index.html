@@ -604,6 +604,12 @@ try{
   .cat-card .ph{position:relative;z-index:1;margin:46px 14px 0;border-radius:14px;border:1px solid rgba(233,207,143,.35)}
   .cat-card img{border-radius:14px}
   .cat-body{position:relative;z-index:1}
+  /* Premium category photo: category naam photo ke peeche bada likha hai, isliye outline word nahi;
+     square photo poori dikhe (contain) aur aas-paas ka maroon photo ke rang me ghul jaye */
+  .cat-card.premium .ph{margin-top:14px;background:#560c1e}
+  .cat-card.premium img{object-fit:contain;object-position:50% 50%}
+  .cat-card.premium:hover img{transform:none}
+  .cat-card.premium .cat-body{margin-top:auto}
   /* Dil wala Saved button (photo ke neeche, body me) */
   .gal-body,.best-body{position:relative}
   .gal-body h3,.best-body h3{padding-right:52px}
@@ -733,6 +739,7 @@ try{
     .cat-word{font-size:27px;top:10px}
     .cat-word.long{font-size:18.5px;top:15px}
     .cat-card .ph{margin:40px 10px 0}
+    .cat-card.premium .ph{margin:10px 10px 0}
     .new-grid{grid-template-columns:repeat(2,1fr);gap:12px}
     .na-head{align-items:flex-start}
     .app-bar{width:100vw;bottom:0;border-radius:22px 22px 0 0;border-left:0;border-right:0;border-bottom:0;padding-top:10px}
@@ -861,12 +868,12 @@ try{
         <p class="hindi-sub">Category chunein, usi ke designs neeche dikhenge</p>
       </div>
       <div class="cat-grid">
-        <a class="cat-card reveal" href="#collection" data-goto-filter="ad"><span class="cat-word" aria-hidden="true">AD SETS</span><span class="ph"><img src="media/8effdbde961f.jpg" alt="Double-layer American diamond necklace set" loading="lazy" decoding="async"></span><span class="cat-body"><b>AD Sets</b><span>American diamond necklace sets</span></span></a>
-        <a class="cat-card reveal" href="#collection" data-goto-filter="kundan"><span class="cat-word" aria-hidden="true">KUNDAN</span><span class="ph"><img src="media/db3e9a96cf2e.jpg" alt="Turquoise stone choker set with matching earrings" loading="lazy" decoding="async"></span><span class="cat-body"><b>Kundan</b><span>Tiyani Kundan designs</span></span></a>
-        <a class="cat-card reveal" href="#collection" data-goto-filter="bridal"><span class="cat-word" aria-hidden="true">BRIDAL</span><span class="ph"><img src="media/d00599d69328.jpg" alt="Gold-tone temple bridal necklace set" loading="lazy" decoding="async"></span><span class="cat-body"><b>Bridal</b><span>Shaadi ke liye shandaar sets</span></span></a>
+        <a class="cat-card premium reveal" href="#collection" data-goto-filter="ad"><span class="ph"><img src="media/d0a8d53d3cc2.jpg" alt="AD Sets — double-layer American diamond necklace set with matching earrings on maroon display" loading="lazy" decoding="async"></span><span class="cat-body"><b>AD Sets</b><span>American diamond necklace sets</span></span></a>
+        <a class="cat-card premium reveal" href="#collection" data-goto-filter="kundan"><span class="ph"><img src="media/6579a118ef84.jpg" alt="Kundan — emerald-green stone necklace set with matching earrings on maroon display" loading="lazy" decoding="async"></span><span class="cat-body"><b>Kundan</b><span>Tiyani Kundan designs</span></span></a>
+        <a class="cat-card premium reveal" href="#collection" data-goto-filter="bridal"><span class="ph"><img src="media/1fefad56c02b.jpg" alt="Temple — gold-tone temple bridal necklace set with matching jhumke on maroon display" loading="lazy" decoding="async"></span><span class="cat-body"><b>Bridal</b><span>Shaadi ke liye shandaar sets</span></span></a>
         <a class="cat-card reveal" href="#collection" data-goto-filter="oxidised"><span class="cat-word long" aria-hidden="true">OXIDISED</span><span class="ph"><img src="media/b12dc7b88ece.jpg" alt="Dark stone oxidised-style necklace set" loading="lazy" decoding="async"></span><span class="cat-body"><b>Oxidised</b><span>Ethnic look ke liye</span></span></a>
         <a class="cat-card reveal" href="#collection" data-goto-filter="rings"><span class="cat-word" aria-hidden="true">RINGS</span><span class="ph"><img src="media/aebb8f45e3c8.jpg" alt="Statement ring with mint-green stone" loading="lazy" decoding="async"></span><span class="cat-body"><b>Rings</b><span>Statement aur daily designs</span></span></a>
-        <a class="cat-card reveal" href="#collection" data-goto-filter="bangles"><span class="cat-word" aria-hidden="true">BANGLES</span><span class="ph"><img src="media/8240fa2ea95e.jpg" alt="Gold-tone bangles" loading="lazy" decoding="async"></span><span class="cat-body"><b>Bangles</b><span>Gold-tone aur stone-work</span></span></a>
+        <a class="cat-card premium reveal" href="#collection" data-goto-filter="bangles"><span class="ph"><img src="media/0cfd36d2dc9b.jpg" alt="Bangles — gold-tone bangles on maroon display" loading="lazy" decoding="async"></span><span class="cat-body"><b>Bangles</b><span>Gold-tone aur stone-work</span></span></a>
         <a class="cat-card reveal" href="#collection" data-goto-filter="earrings"><span class="cat-word" aria-hidden="true">JHUMKE</span><span class="ph"><img src="media/a432fcadd4b9.jpg" alt="Gold-tone earrings" loading="lazy" decoding="async"></span><span class="cat-body"><b>Jhumke</b><span>Traditional se trendy tak</span></span></a>
         <a class="cat-card reveal" href="#collection" data-goto-filter="mangalsutra"><span class="cat-word long" aria-hidden="true">MANGALSUTRA</span><span class="ph"><img src="media/c5993fab895d.jpg" alt="Kale moti wale mangalsutra designs" loading="lazy" decoding="async"></span><span class="cat-body"><b>Mangalsutra</b><span>Roz ke pehnaave ke liye</span></span></a>
       </div>
@@ -896,8 +903,8 @@ try{
             <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2020%20%28Emerald%20Double-Layer%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 20 ki WhatsApp enquiry</a></div>
         </article>
         <article class="best-card reveal">
-          <div class="ph"><img src="media/d18247403664.jpg" alt="American diamond choker necklace set with matching earrings — asli photo, Kanak Jewels dukaan se" loading="lazy" decoding="async"></div>
-          <div class="best-body"><span class="tag">No. 3 · Design 10 · Asli Photo</span><h3>AD Choker Set</h3>
+          <div class="ph"><img src="media/462b73c289cf.jpg" alt="Model wearing the American diamond choker necklace set with matching earrings and maang tika — Kanak Jewels model look" loading="lazy" decoding="async"></div>
+          <div class="best-body"><span class="tag">No. 3 · Design 10 · Model Look</span><h3>AD Choker Set</h3>
             <p class="hindi-line">Tyohar par chamakne ke liye best choice</p>
             <p>Choker style me chamakdaar drops aur matching earrings — festive outfit ke saath perfect pair.</p>
             <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2010%20%28AD%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 10 ki WhatsApp enquiry</a></div>
@@ -1889,10 +1896,10 @@ try{
     var catEntries=[
       {label:'Category',name:'Mangalsutra Designs',img:'media/c5993fab895d.jpg',filter:'mangalsutra',kw:'mangalsutra kala moti roz'},
       {label:'Category',name:'Rings',img:'media/aebb8f45e3c8.jpg',filter:'rings',kw:'ring anguthi statement'},
-      {label:'Category',name:'Bangles',img:'media/8240fa2ea95e.jpg',filter:'bangles',kw:'bangles choodi choodiyan'},
+      {label:'Category',name:'Bangles',img:'media/0cfd36d2dc9b.jpg',filter:'bangles',kw:'bangles choodi choodiyan'},
       {label:'Category',name:'Jhumke & Earrings',img:'media/a432fcadd4b9.jpg',filter:'earrings',kw:'jhumke jhumka earrings dangler'},
-      {label:'Category',name:'Kundan',img:'media/db3e9a96cf2e.jpg',filter:'kundan',kw:'kundan tiyani'},
-      {label:'Category',name:'Bridal Sets',img:'media/d00599d69328.jpg',filter:'bridal',kw:'bridal shaadi dulhan temple'}
+      {label:'Category',name:'Kundan',img:'media/6579a118ef84.jpg',filter:'kundan',kw:'kundan tiyani'},
+      {label:'Category',name:'Bridal Sets',img:'media/1fefad56c02b.jpg',filter:'bridal',kw:'bridal shaadi dulhan temple'}
     ];
     function renderResults(q){
       q=(q||'').trim().toLowerCase().replace(/^design\s*/,'');
