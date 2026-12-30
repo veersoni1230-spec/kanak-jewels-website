@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="site-version" content="2026-12-30-58c">
+<meta name="site-version" content="2026-12-30-58d">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-10R0P301XM"></script>
 <script>
@@ -25,27 +25,16 @@ try{
   }
 }catch(e){}
 </script>
-<title>Kanak Jewels — Artificial Jewellery, Shastri Nagar Jaipur</title>
+<title>Kanak Jewels Jaipur | Artificial Jewellery in Shastri Nagar, Jaipur</title>
 <meta name="description" content="Kanak Jewels, Shop No. 10 Shastri Nagar, Jaipur — American diamond sets, Tiyani Kundan, oxidised jewellery, rings, bangles aur bridal designs. WhatsApp par collection dekhein: 96600 22092.">
 <meta property="og:title" content="Kanak Jewels — Shastri Nagar, Jaipur">
 <meta property="og:description" content="AD necklace sets, Tiyani Kundan, oxidised jewellery, rings, bangles & bridal designs. 40+ five-star Google reviews.">
 <meta property="og:type" content="website">
-<link rel="canonical" href="https://kanak-jewels-jaipur.vercel.app/">
-<meta property="og:url" content="https://kanak-jewels-jaipur.vercel.app/">
-<meta property="og:image" content="https://kanak-jewels-jaipur.vercel.app/media/2c57fb575099.jpg">
-<meta property="og:image:alt" content="Kanak Jewels temple necklace set, Shastri Nagar Jaipur">
-<meta property="og:locale" content="hi_IN">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Kanak Jewels — Shastri Nagar, Jaipur">
-<meta name="twitter:description" content="AD sets, Tiyani Kundan, oxidised jewellery, bridal designs. WhatsApp: 96600 22092">
-<meta name="twitter:image" content="https://kanak-jewels-jaipur.vercel.app/media/2c57fb575099.jpg">
-<meta name="robots" content="index, follow">
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500;600&family=Rozha+One&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"JewelryStore","name":"Kanak Jewels","telephone":"+91-9660022092","address":{"@type":"PostalAddress","streetAddress":"Shop No. 10, Shastri Nagar, Opposite Shastri Nagar Post Office","addressLocality":"Jaipur","postalCode":"302016","addressRegion":"Rajasthan","addressCountry":"IN"},"openingHours":"Mo-Su 10:30-20:00","sameAs":["https://www.instagram.com/tandon.raksha/"]}
+{"@context":"https://schema.org","@type":"JewelryStore","name":"Kanak Jewels","alternateName":["Kanak Jewels Jaipur","Kanak Jewellery Shastri Nagar","कनक ज्वेल्स"],"telephone":"+91-9660022092","address":{"@type":"PostalAddress","streetAddress":"Shop No. 10, Shastri Nagar, Opposite Shastri Nagar Post Office","addressLocality":"Jaipur","postalCode":"302016","addressRegion":"Rajasthan","addressCountry":"IN"},"openingHours":"Mo-Su 10:30-20:00","sameAs":["https://www.instagram.com/tandon.raksha/"]}
 </script>
 <style>
   :root{color-scheme:dark;--maroon:#240710;--maroon-2:#360d1a;--maroon-3:#4a1224;--gold:#c9a24b;--gold-2:#e9cf8f;--gold-3:#f6e7bd;--ivory:#f8f0df;--ivory-dim:#dcc9a8;--line:rgba(201,162,75,.38);--wa:#1faa55}
@@ -878,8 +867,38 @@ try{
     .occ-item:active,.embed-card:active{transform:none!important}
     #intro{display:none!important}
   }
+  /* ============ Button animation: gold shine sweep + tap ripple ============
+     Sirf primary (gold) / WhatsApp / Call (.btn-gold, .btn-wa) buttons.
+     Existing tap squash (.btn:active scale .97) waise ka waisa rehta hai. */
+  .btn-gold::after,.btn-wa::after{
+    background:linear-gradient(115deg,transparent 28%,rgba(201,162,75,.28) 40%,rgba(246,231,189,.62) 47%,rgba(255,255,255,.78) 50%,rgba(246,231,189,.55) 53%,rgba(201,162,75,.3) 60%,transparent 72%);
+    transform:translateX(-160%);
+    animation:btnGoldShine 3.8s cubic-bezier(.22,1,.36,1) infinite;
+  }
+  .btn-wa::after{animation-delay:1.15s}
+  @keyframes btnGoldShine{
+    0%{transform:translateX(-160%)}
+    18%,100%{transform:translateX(160%)}
+  }
+  .btn-ripple{
+    position:absolute;z-index:1;border-radius:50%;pointer-events:none;
+    background:radial-gradient(circle,rgba(255,248,220,.72) 0%,rgba(233,207,143,.48) 42%,rgba(201,162,75,.18) 68%,transparent 72%);
+    transform:translate(-50%,-50%) scale(0);
+    animation:btnRipple .45s cubic-bezier(.22,1,.36,1) forwards;
+  }
+  .btn-wa .btn-ripple{
+    background:radial-gradient(circle,rgba(246,231,189,.78) 0%,rgba(201,162,75,.5) 44%,rgba(201,162,75,.16) 68%,transparent 72%);
+  }
+  @keyframes btnRipple{
+    0%{transform:translate(-50%,-50%) scale(0);opacity:1}
+    100%{transform:translate(-50%,-50%) scale(1);opacity:0}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .btn-gold::after,.btn-wa::after{display:none!important;animation:none!important}
+    .btn-ripple{display:none!important}
+  }
 </style>
-</head>
+<link rel="canonical" href="https://kanak-jewels-jaipur.vercel.app/"><meta property="og:url" content="https://kanak-jewels-jaipur.vercel.app/"><meta property="og:image" content="https://kanak-jewels-jaipur.vercel.app/media/2c57fb575099.jpg"><meta property="og:locale" content="hi_IN"><meta name="twitter:card" content="summary_large_image"><meta name="robots" content="index,follow"></head>
 <body>
 <div id="intro" aria-label="Kanak Jewels">
   <div class="intro-panel left" aria-hidden="true"></div>
@@ -2610,6 +2629,37 @@ try{
   setInterval(checkVersion,60000);
   document.addEventListener('visibilitychange',function(){if(!document.hidden)checkVersion();});
   window.addEventListener('focus',checkVersion);
+})();
+</script>
+<script>
+/* Button tap ripple: primary / WhatsApp / Call buttons par gold ripple.
+   Existing squash (.btn:active) CSS se hi chalta rehta hai. */
+(function(){
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  function ripple(btn, x, y){
+    var r = btn.getBoundingClientRect();
+    if (!r.width || !r.height) return;
+    var d = Math.max(r.width, r.height) * 2.2;
+    var span = document.createElement('span');
+    span.className = 'btn-ripple';
+    span.setAttribute('aria-hidden', 'true');
+    span.style.width = span.style.height = d + 'px';
+    span.style.left = (x - r.left) + 'px';
+    span.style.top = (y - r.top) + 'px';
+    btn.appendChild(span);
+    setTimeout(function(){ if (span.parentNode) span.parentNode.removeChild(span); }, 520);
+  }
+  document.addEventListener('pointerdown', function(e){
+    var btn = e.target.closest ? e.target.closest('.btn-gold,.btn-wa') : null;
+    if (btn) ripple(btn, e.clientX, e.clientY);
+  }, { passive: true });
+  document.addEventListener('click', function(e){
+    if (e.detail !== 0) return; /* keyboard se activate hua — centre ripple */
+    var btn = e.target.closest ? e.target.closest('.btn-gold,.btn-wa') : null;
+    if (!btn) return;
+    var r = btn.getBoundingClientRect();
+    ripple(btn, r.left + r.width / 2, r.top + r.height / 2);
+  });
 })();
 </script>
 </body>
