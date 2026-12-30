@@ -17,9 +17,9 @@ try{
 }catch(e){}
 </script>
 <title>Kanak Jewels — Artificial Jewellery, Shastri Nagar Jaipur</title>
-<meta name="description" content="Kanak Jewels, Shop No. 10 Shastri Nagar, Jaipur — American diamond sets, Tiyani Kundan, oxidised jewellery, anti-tarnish rings, bangles aur bridal designs. WhatsApp par collection dekhein: 96600 22092.">
+<meta name="description" content="Kanak Jewels, Shop No. 10 Shastri Nagar, Jaipur — American diamond sets, Tiyani Kundan, oxidised jewellery, rings, bangles aur bridal designs. WhatsApp par collection dekhein: 96600 22092.">
 <meta property="og:title" content="Kanak Jewels — Shastri Nagar, Jaipur">
-<meta property="og:description" content="AD necklace sets, Tiyani Kundan, oxidised jewellery, anti-tarnish rings, bangles & bridal designs. 40+ five-star Google reviews.">
+<meta property="og:description" content="AD necklace sets, Tiyani Kundan, oxidised jewellery, rings, bangles & bridal designs. 40+ five-star Google reviews.">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://kanak-jewels-jaipur.vercel.app/">
 <meta property="og:url" content="https://kanak-jewels-jaipur.vercel.app/">
@@ -41,7 +41,7 @@ try{
 <style>
   :root{color-scheme:dark;--maroon:#240710;--maroon-2:#360d1a;--maroon-3:#4a1224;--gold:#c9a24b;--gold-2:#e9cf8f;--gold-3:#f6e7bd;--ivory:#f8f0df;--ivory-dim:#dcc9a8;--line:rgba(201,162,75,.38);--wa:#1faa55}
   *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth;scroll-padding-top:86px}
   body{font-family:'Jost',system-ui,sans-serif;background:var(--maroon);color:var(--ivory);line-height:1.6;overflow-x:hidden}
   img{display:block;max-width:100%}
   a{color:inherit;text-decoration:none}
@@ -85,7 +85,7 @@ try{
   .hero-badge{position:absolute;left:-18px;bottom:34px;background:rgba(36,7,16,.9);border:1px solid var(--line);border-radius:14px;padding:12px 18px;backdrop-filter:blur(8px);box-shadow:0 14px 34px rgba(0,0,0,.45)}
   .hero-badge .stars{color:var(--gold-2);letter-spacing:3px;font-size:16px;line-height:1.2}
   .hero-badge .txt{font-size:13px;color:var(--ivory-dim)}
-  .hero-price{position:absolute;left:10px;right:auto;top:12px;background:linear-gradient(135deg,var(--gold-3),var(--gold));color:#33160a;border-radius:14px;padding:10px 16px;box-shadow:0 14px 34px rgba(0,0,0,.4);transform:rotate(3deg)}
+  .hero-price{position:absolute;left:-20px;top:34px;background:linear-gradient(135deg,var(--gold-3),var(--gold));color:#33160a;border-radius:14px;padding:10px 16px;box-shadow:0 14px 34px rgba(0,0,0,.4);transform:rotate(-3deg)}
   .hero-price b{display:block;font-family:'Cormorant Garamond',serif;font-size:24px;line-height:1}
   .hero-price span{font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:600}
   .marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--maroon-2);overflow:hidden;padding:14px 0}
@@ -119,7 +119,7 @@ try{
   .card .ask{margin-top:12px;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:999px;border:1px solid var(--gold);color:var(--gold-2);font-size:14.5px;font-weight:500;padding:9px 14px;text-align:center;transition:background .18s ease}
   .card .ask:hover,.card .ask:active{background:rgba(201,162,75,.16)}
   .alt{background:linear-gradient(180deg,var(--maroon),var(--maroon-2) 18%,var(--maroon-2) 82%,var(--maroon))}
-  .insta-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .insta-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;max-width:780px;margin:0 auto}
   .embed-card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
   .embed-box{position:relative;height:480px;background:linear-gradient(160deg,#3d0f1d,#240710)}
   .embed-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -171,7 +171,7 @@ try{
   @keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
   @keyframes shimmer{to{background-position:220% center}}
   @keyframes floatY{from{transform:translateY(0)}to{transform:translateY(-7px)}}
-  @keyframes priceBob{0%,100%{transform:rotate(3deg) translateY(0)}50%{transform:rotate(3deg) translateY(-5px)}}
+  @keyframes priceBob{0%,100%{transform:rotate(-3deg) translateY(0)}50%{transform:rotate(-3deg) translateY(-5px)}}
   @keyframes waPulse{0%{box-shadow:0 12px 32px rgba(0,0,0,.45),0 0 0 0 rgba(31,170,85,.45)}70%{box-shadow:0 12px 32px rgba(0,0,0,.45),0 0 0 16px rgba(31,170,85,0)}100%{box-shadow:0 12px 32px rgba(0,0,0,.45),0 0 0 0 rgba(31,170,85,0)}}
   @keyframes dotPulse{0%,100%{box-shadow:0 0 6px rgba(46,204,113,.6)}50%{box-shadow:0 0 14px rgba(46,204,113,1)}}
   /* Hero entrance on load (base state stays visible if animations are off) */
@@ -377,7 +377,7 @@ try{
     .why-grid{grid-template-columns:1fr}.occ-grid{grid-template-columns:1fr}.occ-item{min-height:240px}
     .brand-name{font-size:21px}.brand-mark{width:38px;height:38px;flex-basis:38px;font-size:20px}.brand-sub{font-size:9px;letter-spacing:.2em}
     .top-nav .btn{padding:8px 15px;font-size:14px;min-height:44px}
-    .hero-badge{left:6px;bottom:18px;padding:10px 14px}.hero-price{left:8px;right:auto;top:10px;padding:8px 12px}.visit-card{padding:30px 22px}.wa-float{display:none}
+    .hero-badge{left:6px;bottom:18px;padding:10px 14px}.hero-price{left:2px;right:auto;top:14px;padding:7px 11px}.hero-price b{font-size:18px}.hero-price span{font-size:9px;letter-spacing:.05em}.visit-card{padding:30px 22px}.wa-float{display:none}
     .mobile-bar{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:rgba(36,7,16,.96);border-top:1px solid var(--line);backdrop-filter:blur(12px)}
     .mobile-bar a{display:flex;align-items:center;justify-content:center;gap:7px;min-height:52px;border-radius:13px;font-size:15px;font-weight:500;border:1px solid var(--gold);color:var(--gold-2)}
     .mobile-bar a svg{width:17px;height:17px}
@@ -454,6 +454,130 @@ try{
     .shop-front figcaption{padding:20px 22px}
     .best-card.wide .model-look{font-size:10px;letter-spacing:.09em;padding:5px 10px;left:12px;bottom:12px;white-space:nowrap}
   }
+
+  /* ============ Phase 2: professional look ============ */
+  .sec-cta{text-align:center;margin-top:38px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  /* Hero caption below photo — no text over jewellery */
+  .hero-caption{margin-top:16px;display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;align-items:center;border:1px solid var(--line);border-radius:14px;padding:12px 18px;background:rgba(74,18,36,.35);font-size:14.5px;color:var(--ivory-dim)}
+  .hero-caption b{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--ivory)}
+  .hero-stars{color:var(--gold-2);letter-spacing:2px}
+  .hero-stars i{font-style:normal;letter-spacing:0;color:var(--ivory-dim);font-size:13.5px}
+  /* Categories */
+  .cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .cat-card{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:linear-gradient(180deg,var(--maroon-3),var(--maroon-2));display:flex;flex-direction:column;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+  .cat-card:hover{transform:translateY(-5px);border-color:rgba(233,207,143,.8);box-shadow:0 18px 42px rgba(0,0,0,.42)}
+  .cat-card .ph{display:block;overflow:hidden}
+  .cat-body{padding:16px 18px;display:flex;flex-direction:column;gap:2px}
+  .cat-body b{font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:600;line-height:1.15}
+  .cat-body span{font-size:14px;font-weight:300;color:var(--ivory-dim)}
+  /* Uniform photo crop everywhere: same 4/5 frame, tight centre crop
+     so shop counter (bottom) and price tags (corners) stay out of frame */
+  .cat-card img,.card img,.gal-card img,.occ-item img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 36%;transform:scale(1.16);transition:transform .5s ease}
+  .cat-card:hover img,.card:hover img,.gal-card:hover img,.occ-item:hover img{transform:scale(1.22)}
+  .best-grid{grid-template-columns:repeat(4,1fr);grid-template-rows:none}
+  .best-card .ph{flex:none;min-height:0;aspect-ratio:4/5}
+  .best-card .ph img{object-position:50% 30%}
+  .best-body h3,.best-card.featured h3{font-size:24px}
+  .best-card .hindi-line,.best-card.featured .hindi-line{font-size:17.5px}
+  .gal-tag{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-2)}
+  /* Occasions: photo on top, text below */
+  .occ-item{display:flex;flex-direction:column;align-items:stretch;min-height:0;background:linear-gradient(180deg,var(--maroon-3),var(--maroon-2))}
+  .occ-item img{position:static;height:auto}
+  .occ-item .txt{position:static;padding:20px 22px}
+  /* Shop front: caption below photo */
+  .shop-front figcaption{position:static;padding:22px 28px;text-shadow:none;background:rgba(74,18,36,.35)}
+  .shop-front img{aspect-ratio:16/9;object-position:50% 30%}
+  /* Gold phone icon */
+  .phone-big{display:inline-flex;align-items:center;gap:12px}
+  .phone-big svg{width:26px;height:26px;color:var(--gold);flex:0 0 26px}
+  /* Map: maroon placeholder until the map loads */
+  .map-box{background:radial-gradient(420px 260px at 50% 38%,rgba(201,162,75,.16),transparent 70%),linear-gradient(180deg,var(--maroon-3),var(--maroon-2))}
+  .map-placeholder{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--gold-2);text-align:center;padding:20px}
+  .map-placeholder svg{width:44px;height:44px;color:var(--gold)}
+  .map-placeholder b{font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--ivory)}
+  .map-placeholder span{font-size:14px;font-weight:300;color:var(--ivory-dim)}
+  .map-box iframe{opacity:0;transition:opacity .6s ease}
+  .map-box.loaded iframe{opacity:1}
+  .map-box.loaded .map-placeholder{display:none}
+  /* Lightbox: same tight crop, no counter / price tag */
+  .lb-in img{aspect-ratio:4/5;object-fit:cover;object-position:50% 36%;max-height:68vh}
+  @media (max-width:1020px){.best-grid{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:680px){
+    .cat-grid{grid-template-columns:repeat(2,1fr);gap:13px}
+    .cat-body{padding:13px 14px}.cat-body b{font-size:20px}.cat-body span{font-size:12.5px}
+    .best-grid{gap:13px}.best-card .ph{min-height:0}
+    .hero-caption{justify-content:center;text-align:center}
+    .shop-front img{aspect-ratio:4/3}
+    .shop-front figcaption{padding:18px 20px}
+  }
+  @media (prefers-reduced-motion:reduce){.cat-card,.cat-card img,.map-box iframe{transition:none}.cat-card:hover{transform:none}}
+
+  /* ============ Final fix: photo ke upar koi text/badge nahi, menu, policy ============ */
+  section[id],#videos{scroll-margin-top:84px}
+  .hero-badge,.hero-price,.model-look,.best-num,.best-price,.gal-num,.vid-tap{display:none!important}
+  /* Jewellery poori dikhe: halka crop, zoom nahi, photo par frame-line nahi */
+  .hero-img img{aspect-ratio:3/4;object-position:50% 16%;transform:scale(1.04)}
+  .intro-arch{aspect-ratio:3/4}
+  .intro-arch img{object-position:50% 16%}
+  .best-card .ph{aspect-ratio:3/4}
+  .best-card .ph img{object-position:50% 20%}
+  .cat-card img,.card img,.gal-card img,.occ-item img{aspect-ratio:3/4;object-position:50% 40%;transform:none}
+  .cat-card:hover img,.card:hover img,.gal-card:hover img,.occ-item:hover img{transform:scale(1.04)}
+  .card .ph::before,.best-card .ph::before,.gal-card .ph::before,.gift-img::before,.shop-front::before{display:none}
+  .gift-img{min-height:0;aspect-ratio:4/5}
+  .gift-img img{object-position:50% 34%}
+  .shop-front img{aspect-ratio:16/10;object-position:50% 16%}
+  .lb-in img{aspect-ratio:auto;object-fit:contain;object-position:50% 50%}
+  .hero-ask{flex:1 1 100%;display:inline-flex;align-items:center;justify-content:center;min-height:46px;border:1px solid var(--gold);border-radius:999px;color:var(--gold-2);font-weight:500;padding:9px 16px;text-align:center}
+  .hero-ask:hover,.hero-ask:active{background:rgba(201,162,75,.16)}
+  /* Top three-line menu */
+  .top-actions{display:flex;align-items:center;gap:12px}
+  .menu-btn{width:48px;height:48px;flex:0 0 48px;border-radius:50%;border:1px solid var(--gold);background:rgba(201,162,75,.07);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+  .menu-btn span{display:block;width:20px;height:2px;border-radius:2px;background:var(--gold-2);transition:transform .25s ease,opacity .2s ease}
+  .menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  .menu-panel{position:absolute;top:calc(100% + 10px);right:max(16px,calc((100vw - 1160px)/2 + 20px));width:min(348px,calc(100vw - 32px));z-index:70;background:linear-gradient(180deg,#430f20,#2a0813);border:1px solid rgba(233,207,143,.55);border-radius:18px;box-shadow:0 26px 60px rgba(0,0,0,.6);padding:10px;display:none}
+  .menu-panel.open{display:block;animation:menuIn .22s ease both}
+  @keyframes menuIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
+  .menu-head{padding:10px 14px 8px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-2)}
+  .menu-panel a{display:flex;align-items:center;gap:13px;min-height:54px;padding:9px 14px;border-radius:12px;border-top:1px solid rgba(201,162,75,.16)}
+  .menu-panel a:first-of-type{border-top:0}
+  .menu-panel a:hover,.menu-panel a:active{background:rgba(201,162,75,.13)}
+  .menu-panel .mi{color:var(--gold);font-size:10px;flex:0 0 auto}
+  .menu-panel b{display:block;font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:600;line-height:1.15;color:var(--ivory)}
+  .menu-panel small{display:block;font-size:12.5px;font-weight:300;color:var(--ivory-dim);line-height:1.35}
+  .menu-panel .marr{margin-left:auto;color:var(--gold-2);flex:0 0 auto}
+  .call-short{display:none}
+  /* Videos: phone par side-scroll nahi, grid */
+  .vid-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;overflow:visible;padding:0}
+  .vid-card{flex:none}
+  .vid-ask{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;color:var(--gold-2);font-size:13.5px;font-weight:500}
+  /* Policy */
+  .policy-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:980px;margin:0 auto}
+  .policy-item{display:flex;gap:18px;padding:24px 22px;border:1px solid var(--line);border-radius:18px;background:rgba(74,18,36,.32);align-items:flex-start}
+  .policy-item .n{font-family:'Cormorant Garamond',serif;font-size:30px;font-style:italic;color:var(--gold);line-height:1;min-width:38px}
+  .policy-item h3{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:600;line-height:1.2}
+  .policy-item p{font-size:15px;font-weight:300;color:var(--ivory-dim)}
+  .footer-nav{display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:center;margin-top:22px;font-size:14.5px}
+  .footer-nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--gold-2);padding:6px 2px}
+  @media (max-width:680px){
+    .vid-strip{grid-template-columns:repeat(2,1fr);gap:12px}
+    .policy-grid{grid-template-columns:1fr}
+    .policy-item{padding:20px 18px}
+    .shop-front img{aspect-ratio:1/1;object-position:50% 14%}
+    .topbar-in{gap:10px}
+    .brand{gap:9px}
+    .top-actions{gap:9px}
+    .top-nav{gap:0}
+  }
+  @media (max-width:430px){
+    .call-full{display:none}.call-short{display:inline}
+    .brand-name{font-size:19px}
+    .brand-sub{font-size:8px;letter-spacing:.16em}
+    .top-nav .btn{padding:8px 14px}
+  }
+  @media (prefers-reduced-motion:reduce){.menu-panel.open{animation:none}.menu-btn span{transition:none}}
 </style>
 </head>
 <body>
@@ -479,10 +603,11 @@ try{
       <span><span class="brand-name">Kanak Jewels</span><br><span class="brand-sub">Shastri Nagar · Jaipur</span></span>
     </a>
     <nav class="top-nav" aria-label="Main">
-      <a href="#bestsellers">Bestsellers</a><a href="#collection">Collection</a><a href="#gifting">Gifting</a><a href="#visit">Visit Us</a>
-      <a class="btn btn-gold btn-sm" href="tel:+919660022092">Call Karein</a>
+      <a href="#categories">Categories</a><a href="#bestsellers">Bestsellers</a><a href="#collection">Collection</a><a href="#reviews">Reviews</a><a href="#visit">Visit Us</a>
+      <span class="top-actions"><a class="btn btn-gold btn-sm" href="tel:+919660022092"><span class="call-full">Call Karein</span><span class="call-short">Call</span></a><button class="menu-btn" id="menuBtn" type="button" aria-label="Menu kholein — categories aur sections" aria-expanded="false" aria-controls="menuPanel"><span></span><span></span><span></span></button></span>
     </nav>
   </div>
+  <div class="menu-panel" id="menuPanel" aria-label="Sections menu"><div class="menu-head">Menu · Seedha Wahan Jayein</div><a href="#bestsellers"><span class="mi">◆</span><span><b>Bestsellers</b><small>Sabse zyada pasand kiye gaye designs</small></span><span class="marr">→</span></a><a href="#categories"><span class="mi">◆</span><span><b>Categories</b><small>Necklace sets, rings, bangles, jhumke</small></span><span class="marr">→</span></a><a href="#asli-designs"><span class="mi">◆</span><span><b>Saare Designs</b><small>Dukaan ke asli designs, design number ke saath</small></span><span class="marr">→</span></a><a href="#videos"><span class="mi">◆</span><span><b>Videos</b><small>Designs ki asli chamak video me</small></span><span class="marr">→</span></a><a href="#reviews"><span class="mi">◆</span><span><b>Reviews</b><small>Google par customers ke reviews</small></span><span class="marr">→</span></a><a href="#visit"><span class="mi">◆</span><span><b>Dukaan / Address</b><small>Pata, timing aur directions</small></span><span class="marr">→</span></a><a href="#policy"><span class="mi">◆</span><span><b>Exchange &amp; Refund Policy</b><small>Kharidne se pehle ye zaroor padhein</small></span><span class="marr">→</span></a></div>
 </header>
 <main id="top">
   <div class="hero">
@@ -491,7 +616,7 @@ try{
       <div>
         <div class="hero-eyebrow">Artificial · Imitation Jewellery</div>
         <h1>Har occasion ke liye <em>shahi chamak,</em> bina sone ke daam ke</h1>
-        <p class="lead">American diamond sets, Tiyani Kundan, oxidised jewellery aur anti-tarnish rings — Shastri Nagar ki apni dukaan <strong>Kanak Jewels</strong> par shaadi, festival aur daily wear ke latest designs <strong>model par pehne hue</strong> dekhiye, aur neeche <strong>Asli Designs</strong> me dukaan ki real photos bhi. Pasand aaye to seedha WhatsApp par enquiry karein.</p>
+        <p class="lead">American diamond sets, Tiyani Kundan, oxidised jewellery aur rings — Shastri Nagar ki apni dukaan <strong>Kanak Jewels</strong> par shaadi, festival aur daily wear ke latest designs <strong>model par pehne hue</strong> dekhiye, aur <strong>neeche</strong> dukaan ki real photos bhi. Pasand aaye to seedha WhatsApp par enquiry karein.</p>
         <div class="hero-cta">
           <a class="btn btn-wa" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20latest%20collection%20dekhna%20hai." target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg>
@@ -501,269 +626,86 @@ try{
         </div>
         <div class="hero-points">
           <span><i>◆</i> AD Sets with Earrings &amp; Tika</span>
-          <span><i>◆</i> Anti-Tarnish Finish</span>
+          <span><i>◆</i> Tiyani Kundan Designs</span>
           <span><i>◆</i> Bridal &amp; Festival Designs</span>
         </div>
       </div>
       <div class="hero-img">
-        <div class="arch"><img src="media/95ee3e637ec9.jpg" alt="Model wearing the gold temple necklace set with matching jhumke and maroon bridal outfit — Kanak Jewels model look" fetchpriority="high"></div>
-        <span class="model-look">Model Look</span>
-        <div class="hero-price"><span>Bridal Special</span><b>Temple Set</b><span>Shaadi ke liye shandaar</span></div>
-        <div class="hero-badge"><div class="stars">★★★★★</div><div class="txt">40+ five-star Google reviews</div></div>
+        <div class="arch"><img src="media/95ee3e637ec9.jpg" alt="Model wearing the gold-tone temple necklace set with matching jhumke and maroon bridal outfit — Kanak Jewels model look" fetchpriority="high"></div>
+        <div class="hero-caption"><span><b>Temple Set</b> · Design 28 · Bridal Special · Model Look</span><span class="hero-stars">★★★★★ <i>40+ five-star Google reviews</i></span><a class="hero-ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2028%20%28Gold-Tone%20Temple%20Necklace%20Set%2C%20hero%20photo%20wala%20Temple%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 28 ki WhatsApp enquiry karein →</a></div>
       </div>
     </div>
   </div>
 
-  <section id="bestsellers">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div class="rule"></div>
-        <h2>Our <em>Bestsellers</em></h2>
-        <p class="hindi-sub">Sabse zyada pasand kiye jaane wale designs, model par pehne hue</p>
-        <p>Har set ka look pehle model par dekhiye — phir neeche Asli Designs me usi design ki dukaan wali real photo bhi milegi. Pasand aaye to ek tap me WhatsApp par enquiry karein.</p>
-      </div>
-      <div class="best-grid">
-        <article class="best-card featured reveal">
-          <div class="ph"><span class="best-num">No. 1</span><span class="best-price"><b>₹1,450</b><span>Instagram par</span></span><span class="model-look">Model Look</span><img src="media/5cc1efe63ab7.jpg" alt="Model wearing the mint American diamond double-layer necklace set with matching earrings — Kanak Jewels model look" loading="lazy" decoding="async"></div>
-          <div class="best-body"><span class="tag">Sparkle With Grace</span><h3>Mint American Diamond Set</h3>
-            <p class="hindi-line">Shaadi aur reception ke liye shandaar look</p>
-            <p>Double-layer necklace aur matching earrings — mint shade me anti-tarnish finish ke saath. Ye set hamare Instagram par ₹1,450 me dikhaya gaya hai.</p>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20American%20diamond%20set%20%28jo%20Instagram%20par%20%E2%82%B91%2C450%20me%20dikhaya%20gaya%20hai%29%20ke%20baare%20me%20jaanna%20hai." target="_blank" rel="noopener">WhatsApp par Enquiry Karein</a></div>
-        </article>
-        <article class="best-card reveal">
-          <div class="ph"><span class="best-num">No. 2</span><span class="model-look">Model Look</span><img src="media/2c57fb575099.jpg" alt="Model wearing the emerald double-layer necklace set with matching earrings and maang tika — Kanak Jewels model look" loading="lazy" decoding="async"></div>
-          <div class="best-body"><span class="tag">Double-Layer Shine</span><h3>Emerald Double-Layer Set</h3>
-            <p class="hindi-line">Hara rang, shahi andaaz</p>
-            <p>Do layer me emerald-green stones, matching earrings aur maang tika ke saath.</p>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2020%20%28Emerald%20Double-Layer%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Price Poochhein</a></div>
-        </article>
-        <article class="best-card reveal">
-          <div class="ph"><span class="best-num">No. 3</span><span class="model-look">Asli Photo</span><img src="media/d18247403664.jpg" alt="American diamond choker necklace set with matching earrings — asli photo, Kanak Jewels dukaan se" loading="lazy" decoding="async"></div>
-          <div class="best-body"><span class="tag">Festival Favourite</span><h3>AD Choker Set</h3>
-            <p class="hindi-line">Tyohar par chamakne ke liye best choice</p>
-            <p>Choker style me chamakdaar drops aur matching earrings — festive outfit ke saath perfect pair.</p>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2010%20%28AD%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Price Poochhein</a></div>
-        </article>
-        <article class="best-card wide reveal">
-          <div class="ph"><span class="best-num">No. 4</span><span class="model-look">Model Look</span><img src="media/f4f8ac79797e.jpg" alt="Model wearing the pink American diamond necklace set with matching earrings — Kanak Jewels model look" loading="lazy" decoding="async"></div>
-          <div class="best-body"><span class="tag">Soft &amp; Graceful</span><h3>Pink AD Necklace Set</h3>
-            <p class="hindi-line">Soft pink, graceful look — party ke liye perfect</p>
-            <p>Soft pink pendant aur matching earrings — party aur festival, dono ke liye graceful look.</p>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2012%20%28Pink%20AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Price Poochhein</a></div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-
-  <section class="alt" id="asli-designs">
-    <div class="wrap">
-      <div class="sec-head on-alt reveal">
-        <div class="rule"></div>
-        <h2>Asli Designs — <em>Dukaan Se Seedha</em></h2>
-        <p class="hindi-sub">Model Look ke baad, asli design bhi dekhiye</p>
-        <p>Ye saari photos hamari dukaan ke asli designs ki hain — koi sample photo nahi. Jo design pasand aaye, us par tap karke bada dekhein aur WhatsApp par usi design number se enquiry karein.</p>
-      </div>
-      <div class="gal-grid">
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/d00599d69328.jpg" data-title="Design 28 · Gold Temple Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2028%20%28Gold%20Temple%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 28 bada karke dekhein"><span class="gal-num">Design 28</span><img src="media/d00599d69328.jpg" alt="Gold Temple Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>Gold Temple Necklace Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2028%20%28Gold%20Temple%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/96243aec86eb.jpg" data-title="Design 11 · Mint AD Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2011%20%28Mint%20AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 11 bada karke dekhein"><span class="gal-num">Design 11</span><img src="media/96243aec86eb.jpg" alt="Mint AD Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>Mint AD Necklace Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2011%20%28Mint%20AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/92955f73eb62.jpg" data-title="Design 20 · Emerald Double-Layer Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2020%20%28Emerald%20Double-Layer%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 20 bada karke dekhein"><span class="gal-num">Design 20</span><img src="media/92955f73eb62.jpg" alt="Emerald Double-Layer Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>Emerald Double-Layer Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2020%20%28Emerald%20Double-Layer%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/d18247403664.jpg" data-title="Design 10 · AD Choker Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2010%20%28AD%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 10 bada karke dekhein"><span class="gal-num">Design 10</span><img src="media/d18247403664.jpg" alt="AD Choker Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>AD Choker Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2010%20%28AD%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/fe3502497985.jpg" data-title="Design 12 · Pink AD Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2012%20%28Pink%20AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 12 bada karke dekhein"><span class="gal-num">Design 12</span><img src="media/fe3502497985.jpg" alt="Pink AD Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>Pink AD Necklace Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2012%20%28Pink%20AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/8effdbde961f.jpg" data-title="Design 26 · Double-Layer AD Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2026%20%28Double-Layer%20AD%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 26 bada karke dekhein"><span class="gal-num">Design 26</span><img src="media/8effdbde961f.jpg" alt="Double-Layer AD Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>Double-Layer AD Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2026%20%28Double-Layer%20AD%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/fc691cf6aecc.jpg" data-title="Design 33 · Gold-Tone Choker Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2033%20%28Gold-Tone%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 33 bada karke dekhein"><span class="gal-num">Design 33</span><img src="media/fc691cf6aecc.jpg" alt="Gold-Tone Choker Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>Gold-Tone Choker Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2033%20%28Gold-Tone%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/db3e9a96cf2e.jpg" data-title="Design 7 · Turquoise Choker Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%207%20%28Turquoise%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 7 bada karke dekhein"><span class="gal-num">Design 7</span><img src="media/db3e9a96cf2e.jpg" alt="Turquoise Choker Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>Turquoise Choker Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%207%20%28Turquoise%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/424a07b418cc.jpg" data-title="Design 8 · AD Pendant Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%208%20%28AD%20Pendant%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 8 bada karke dekhein"><span class="gal-num">Design 8</span><img src="media/424a07b418cc.jpg" alt="AD Pendant Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>AD Pendant Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%208%20%28AD%20Pendant%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/0e3cd8547fed.jpg" data-title="Design 3 · Pastel Stone Choker Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%203%20%28Pastel%20Stone%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 3 bada karke dekhein"><span class="gal-num">Design 3</span><img src="media/0e3cd8547fed.jpg" alt="Pastel Stone Choker Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>Pastel Stone Choker Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%203%20%28Pastel%20Stone%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/c895eb38a341.jpg" data-title="Design 17 · AD Pendant Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2017%20%28AD%20Pendant%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 17 bada karke dekhein"><span class="gal-num">Design 17</span><img src="media/c895eb38a341.jpg" alt="AD Pendant Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>AD Pendant Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2017%20%28AD%20Pendant%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/5bca761f7427.jpg" data-title="Design 22 · AD Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2022%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 22 bada karke dekhein"><span class="gal-num">Design 22</span><img src="media/5bca761f7427.jpg" alt="AD Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>AD Necklace Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2022%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/b12dc7b88ece.jpg" data-title="Design 25 · Dark Stone Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2025%20%28Dark%20Stone%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 25 bada karke dekhein"><span class="gal-num">Design 25</span><img src="media/b12dc7b88ece.jpg" alt="Dark Stone Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>Dark Stone Necklace Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2025%20%28Dark%20Stone%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/d99b6c5b2f27.jpg" data-title="Design 1 · AD Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%201%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 1 bada karke dekhein"><span class="gal-num">Design 1</span><img src="media/d99b6c5b2f27.jpg" alt="AD Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>AD Necklace Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%201%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/e39127f9e8ea.jpg" data-title="Design 2 · AD Pendant Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%202%20%28AD%20Pendant%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 2 bada karke dekhein"><span class="gal-num">Design 2</span><img src="media/e39127f9e8ea.jpg" alt="AD Pendant Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>AD Pendant Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%202%20%28AD%20Pendant%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/46ac8c73216a.jpg" data-title="Design 4 · Gold-Tone Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%204%20%28Gold-Tone%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 4 bada karke dekhein"><span class="gal-num">Design 4</span><img src="media/46ac8c73216a.jpg" alt="Gold-Tone Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>Gold-Tone Necklace Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%204%20%28Gold-Tone%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/094f7a1b80c6.jpg" data-title="Design 6 · Gold-Tone Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%206%20%28Gold-Tone%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 6 bada karke dekhein"><span class="gal-num">Design 6</span><img src="media/094f7a1b80c6.jpg" alt="Gold-Tone Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>Gold-Tone Necklace Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%206%20%28Gold-Tone%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/094f7a1b80c6.jpg" data-title="Design 9 · Gold-Tone Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%209%20%28Gold-Tone%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 9 bada karke dekhein"><span class="gal-num">Design 9</span><img src="media/094f7a1b80c6.jpg" alt="Gold-Tone Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>Gold-Tone Necklace Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%209%20%28Gold-Tone%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/299c371b0398.jpg" data-title="Design 14 · Emerald AD Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2014%20%28Emerald%20AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 14 bada karke dekhein"><span class="gal-num">Design 14</span><img src="media/299c371b0398.jpg" alt="Emerald AD Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>Emerald AD Necklace Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2014%20%28Emerald%20AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/0ddf9de1ae70.jpg" data-title="Design 15 · AD Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2015%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 15 bada karke dekhein"><span class="gal-num">Design 15</span><img src="media/0ddf9de1ae70.jpg" alt="AD Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>AD Necklace Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2015%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/351faf912822.jpg" data-title="Design 16 · AD Choker Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2016%20%28AD%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 16 bada karke dekhein"><span class="gal-num">Design 16</span><img src="media/351faf912822.jpg" alt="AD Choker Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>AD Choker Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2016%20%28AD%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/d04a6634465b.jpg" data-title="Design 18 · AD Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2018%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 18 bada karke dekhein"><span class="gal-num">Design 18</span><img src="media/d04a6634465b.jpg" alt="AD Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>AD Necklace Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2018%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/e8a9fcb06d01.jpg" data-title="Design 19 · AD Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2019%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 19 bada karke dekhein"><span class="gal-num">Design 19</span><img src="media/e8a9fcb06d01.jpg" alt="AD Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>AD Necklace Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2019%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/e4d7c63e5076.jpg" data-title="Design 21 · AD Choker Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2021%20%28AD%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 21 bada karke dekhein"><span class="gal-num">Design 21</span><img src="media/e4d7c63e5076.jpg" alt="AD Choker Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>AD Choker Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2021%20%28AD%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/7ab6d7e8ae60.jpg" data-title="Design 23 · AD Choker Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2023%20%28AD%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 23 bada karke dekhein"><span class="gal-num">Design 23</span><img src="media/7ab6d7e8ae60.jpg" alt="AD Choker Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>AD Choker Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2023%20%28AD%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/7f02354d2209.jpg" data-title="Design 24 · AD Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2024%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 24 bada karke dekhein"><span class="gal-num">Design 24</span><img src="media/7f02354d2209.jpg" alt="AD Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>AD Necklace Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2024%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/e4129d131786.jpg" data-title="Design 29 · AD Teardrop Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2029%20%28AD%20Teardrop%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 29 bada karke dekhein"><span class="gal-num">Design 29</span><img src="media/e4129d131786.jpg" alt="AD Teardrop Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>AD Teardrop Necklace Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2029%20%28AD%20Teardrop%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/bb0971b1fbf1.jpg" data-title="Design 30 · Pearl Necklace" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2030%20%28Pearl%20Necklace%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 30 bada karke dekhein"><span class="gal-num">Design 30</span><img src="media/bb0971b1fbf1.jpg" alt="Pearl Necklace — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>Pearl Necklace</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2030%20%28Pearl%20Necklace%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/1bca9d243aed.jpg" data-title="Design 31 · Pendant Necklace" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2031%20%28Pendant%20Necklace%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 31 bada karke dekhein"><span class="gal-num">Design 31</span><img src="media/1bca9d243aed.jpg" alt="Pendant Necklace — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>Pendant Necklace</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2031%20%28Pendant%20Necklace%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/9392337fd736.jpg" data-title="Design 32 · AD Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2032%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 32 bada karke dekhein"><span class="gal-num">Design 32</span><img src="media/9392337fd736.jpg" alt="AD Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>AD Necklace Set</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2032%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/2d3b2e7fdec0.jpg" data-title="Design 5 · Earrings Collection" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%205%20%28Earrings%20Collection%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 5 bada karke dekhein"><span class="gal-num">Design 5</span><img src="media/2d3b2e7fdec0.jpg" alt="Earrings Collection — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>Earrings Collection</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%205%20%28Earrings%20Collection%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/935106b55fe9.jpg" data-title="Design 13 · Earrings Collection" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2013%20%28Earrings%20Collection%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 13 bada karke dekhein"><span class="gal-num">Design 13</span><img src="media/935106b55fe9.jpg" alt="Earrings Collection — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>Earrings Collection</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2013%20%28Earrings%20Collection%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/a432fcadd4b9.jpg" data-title="Design 27 · Gold-Tone Earrings" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2027%20%28Gold-Tone%20Earrings%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 27 bada karke dekhein"><span class="gal-num">Design 27</span><img src="media/a432fcadd4b9.jpg" alt="Gold-Tone Earrings — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>Gold-Tone Earrings</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2027%20%28Gold-Tone%20Earrings%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-        <article class="gal-card">
-          <button class="ph" type="button" data-lb="media/8240fa2ea95e.jpg" data-title="Design 34 · Gold-Tone Bangles" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2034%20%28Gold-Tone%20Bangles%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 34 bada karke dekhein"><span class="gal-num">Design 34</span><img src="media/8240fa2ea95e.jpg" alt="Gold-Tone Bangles — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
-          <div class="gal-body"><h3>Gold-Tone Bangles</h3>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2034%20%28Gold-Tone%20Bangles%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Enquiry</a></div>
-        </article>
-      </div>
-      <div class="vid-head reveal">
-        <h3>Video Me Dekhein — <em>Asli Chamak</em></h3>
-        <p>Designs ko video me dekhiye — chamak aur finishing bilkul waisi, jaisi dukaan par dikhegi. Sound aur badi screen ke liye video par tap karein.</p>
-      </div>
-      <div class="vid-strip" aria-label="Design videos">
-        <div class="vid-card"><span class="vid-tap">▶ Sound ke liye tap</span><video src="media/35e0e984ecee.mp4" poster="media/213a6c3edda6.jpg" muted loop playsinline autoplay preload="none" aria-label="Temple Necklace Set video"></video><div class="vcap"><b>Temple Necklace Set</b>Dukaan par asli chamak</div></div>
-        <div class="vid-card"><span class="vid-tap">▶ Sound ke liye tap</span><video src="media/0d34b679c0ba.mp4" poster="media/46979224435f.jpg" muted loop playsinline autoplay preload="none" aria-label="Green Pendant Set video"></video><div class="vcap"><b>Green Pendant Set</b>Paas se design dekhein</div></div>
-        <div class="vid-card"><span class="vid-tap">▶ Sound ke liye tap</span><video src="media/5cd00b17c556.mp4" poster="media/a96de2a00742.jpg" muted loop playsinline autoplay preload="none" aria-label="Gold Temple Necklace video"></video><div class="vcap"><b>Gold Temple Necklace</b>Haath me lekar look</div></div>
-        <div class="vid-card"><span class="vid-tap">▶ Sound ke liye tap</span><video src="media/1858f2feaf9a.mp4" poster="media/39b47ebd398e.jpg" muted loop playsinline autoplay preload="none" aria-label="Gold-Tone Bangles video"></video><div class="vcap"><b>Gold-Tone Bangles</b>Choodiyon ki chamak</div></div>
-        <div class="vid-card"><span class="vid-tap">▶ Sound ke liye tap</span><video src="media/2fd7df19db6b.mp4" poster="media/bfe752d2a0a9.jpg" muted loop playsinline autoplay preload="none" aria-label="Broad Gold Bangles video"></video><div class="vcap"><b>Broad Gold Bangles</b>Bridal look ke liye</div></div>
-        <div class="vid-card"><span class="vid-tap">▶ Sound ke liye tap</span><video src="media/e022f2bd1ab5.mp4" poster="media/aebb8f45e3c8.jpg" muted loop playsinline autoplay preload="none" aria-label="Statement Ring video"></video><div class="vcap"><b>Statement Ring</b>Mint stone ke saath</div></div>
-        <div class="vid-card"><span class="vid-tap">▶ Sound ke liye tap</span><video src="media/279d57ba633a.mp4" poster="media/7a776a99b1d7.jpg" muted loop playsinline autoplay preload="none" aria-label="Flower Ring video"></video><div class="vcap"><b>Flower Ring</b>Green stone design</div></div>
-        <div class="vid-card"><span class="vid-tap">▶ Sound ke liye tap</span><video src="media/c8aef731cd6f.mp4" poster="media/c5993fab895d.jpg" muted loop playsinline autoplay preload="none" aria-label="Mangalsutra Designs video"></video><div class="vcap"><b>Mangalsutra Designs</b>Roz ke pehnaave ke liye</div></div>
-      </div>
-    </div>
-  </section>
 
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track" id="marqueeTrack">
-      <span>American Diamond Sets</span><b>◆</b><span>Shaadi Special</span><b>◆</b><span>Tiyani Kundan</span><b>◆</b><span>Moissanite Necklaces</span><b>◆</b><span>Har Occasion ke Liye</span><b>◆</b><span>Oxidised Jewellery</span><b>◆</b><span>Anti-Tarnish Rings</span><b>◆</b><span>Bangles &amp; Bracelets</span><b>◆</b><span>Bridal Designs</span><b>◆</b><span>Silver Replica Danglers</span><b>◆</b>
+      <span>American Diamond Sets</span><b>◆</b><span>Shaadi Special</span><b>◆</b><span>Tiyani Kundan</span><b>◆</b><span>Necklace Sets</span><b>◆</b><span>Har Occasion ke Liye</span><b>◆</b><span>Oxidised Jewellery</span><b>◆</b><span>Rings</span><b>◆</b><span>Bangles &amp; Bracelets</span><b>◆</b><span>Bridal Designs</span><b>◆</b><span>Silver Replica Danglers</span><b>◆</b>
     </div>
   </div>
-
+  <section id="categories">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="rule"></div>
+        <h2>Categories — <em>kya dhoondh rahe hain?</em></h2>
+        <p class="hindi-sub">Category chunein, usi ke designs neeche dikhenge</p>
+      </div>
+      <div class="cat-grid">
+        <a class="cat-card reveal" href="#collection" data-goto-filter="sets"><span class="ph"><img src="media/8effdbde961f.jpg" alt="Double-layer American diamond necklace set" loading="lazy" decoding="async"></span><span class="cat-body"><b>Necklace Sets</b><span>AD, kundan aur bridal sets</span></span></a>
+        <a class="cat-card reveal" href="#collection" data-goto-filter="rings"><span class="ph"><img src="media/aebb8f45e3c8.jpg" alt="Statement ring with mint-green stone" loading="lazy" decoding="async"></span><span class="cat-body"><b>Rings</b><span>Statement aur daily designs</span></span></a>
+        <a class="cat-card reveal" href="#collection" data-goto-filter="bangles"><span class="ph"><img src="media/8240fa2ea95e.jpg" alt="Gold-tone bangles" loading="lazy" decoding="async"></span><span class="cat-body"><b>Bangles</b><span>Gold-tone aur stone-work</span></span></a>
+        <a class="cat-card reveal" href="#collection" data-goto-filter="earrings"><span class="ph"><img src="media/a432fcadd4b9.jpg" alt="Gold-tone earrings" loading="lazy" decoding="async"></span><span class="cat-body"><b>Jhumke &amp; Earrings</b><span>Traditional se trendy tak</span></span></a>
+        <a class="cat-card reveal" href="#collection" data-goto-filter="oxidised"><span class="ph"><img src="media/b12dc7b88ece.jpg" alt="Dark stone oxidised-style necklace set" loading="lazy" decoding="async"></span><span class="cat-body"><b>Oxidised</b><span>Ethnic look ke liye</span></span></a>
+        <a class="cat-card reveal" href="#collection" data-goto-filter="sets"><span class="ph"><img src="media/d00599d69328.jpg" alt="Gold-tone temple bridal necklace set" loading="lazy" decoding="async"></span><span class="cat-body"><b>Bridal &amp; Temple</b><span>Shaadi ke liye shandaar</span></span></a>
+      </div>
+    </div>
+  </section>
+  <section class="alt" id="bestsellers">
+    <div class="wrap">
+      <div class="sec-head on-alt reveal">
+        <div class="rule"></div>
+        <h2>Our <em>Bestsellers</em></h2>
+        <p class="hindi-sub">Sabse zyada pasand kiye jaane wale designs, model par pehne hue</p>
+        <p>Har set ka look pehle model par dekhiye — phir neeche usi design ki dukaan wali real photo bhi milegi. Pasand aaye to ek tap me WhatsApp par enquiry karein.</p>
+      </div>
+      <div class="best-grid">
+        <article class="best-card reveal">
+          <div class="ph"><img src="media/5cc1efe63ab7.jpg" alt="Model wearing the mint American diamond double-layer necklace set with matching earrings — Kanak Jewels model look" loading="lazy" decoding="async"></div>
+          <div class="best-body"><span class="tag">No. 1 · Design 11 · Model Look</span><h3>Mint American Diamond Set</h3>
+            <p class="hindi-line">Shaadi aur reception ke liye shandaar look</p>
+            <p>Double-layer necklace aur matching earrings — mint shade me. Ye set hamare Instagram par ₹1,450 me dikhaya gaya hai.</p>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2011%20%28Mint%20American%20Diamond%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 11 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="best-card reveal">
+          <div class="ph"><img src="media/2c57fb575099.jpg" alt="Model wearing the emerald double-layer necklace set with matching earrings and maang tika — Kanak Jewels model look" loading="lazy" decoding="async"></div>
+          <div class="best-body"><span class="tag">No. 2 · Design 20 · Model Look</span><h3>Emerald Double-Layer Set</h3>
+            <p class="hindi-line">Hara rang, shahi andaaz</p>
+            <p>Do layer me emerald-green stones, matching earrings aur maang tika ke saath.</p>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2020%20%28Emerald%20Double-Layer%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 20 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="best-card reveal">
+          <div class="ph"><img src="media/d18247403664.jpg" alt="American diamond choker necklace set with matching earrings — asli photo, Kanak Jewels dukaan se" loading="lazy" decoding="async"></div>
+          <div class="best-body"><span class="tag">No. 3 · Design 10 · Asli Photo</span><h3>AD Choker Set</h3>
+            <p class="hindi-line">Tyohar par chamakne ke liye best choice</p>
+            <p>Choker style me chamakdaar drops aur matching earrings — festive outfit ke saath perfect pair.</p>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2010%20%28AD%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 10 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="best-card reveal">
+          <div class="ph"><img src="media/f4f8ac79797e.jpg" alt="Model wearing the pink American diamond necklace set with matching earrings — Kanak Jewels model look" loading="lazy" decoding="async"></div>
+          <div class="best-body"><span class="tag">No. 4 · Design 12 · Model Look</span><h3>Pink AD Necklace Set</h3>
+            <p class="hindi-line">Soft pink, graceful look — party ke liye perfect</p>
+            <p>Soft pink pendant aur matching earrings — party aur festival, dono ke liye graceful look.</p>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2012%20%28Pink%20AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 12 ki WhatsApp enquiry</a></div>
+        </article>
+      </div>
+      <div class="sec-cta reveal"><a class="btn btn-gold" href="#collection">Poora Collection Dekhein →</a></div>
+    </div>
+  </section>
   <section id="collection">
     <div class="wrap">
       <div class="sec-head reveal">
         <div class="rule"></div>
-        <h2>The <em>Collection</em></h2>
+        <h2>Category ke <em>hisaab se</em></h2>
         <p class="hindi-sub">Har category, har occasion ke liye</p>
         <p>Category chunein, design pasand karein — phir ek tap me WhatsApp par price aur availability poochhein. Naye designs ke liye dukaan par bhi aa sakte hain.</p>
       </div>
@@ -779,144 +721,246 @@ try{
         <article class="card reveal" data-cat="sets">
           <div class="ph"><img src="media/8effdbde961f.jpg" alt="Double-layer American diamond necklace set with matching earrings at Kanak Jewels" loading="lazy" decoding="async"></div>
           <div class="card-body"><span class="tag">Sparkle With Grace</span><h3>American Diamond Sets</h3>
-            <p>Necklace ke saath matching earrings aur tika — mint colour jaise soft shades me bhi, anti-tarnish finish ke saath.</p>
-            <span class="price-note">Ek AD set Instagram par ₹1,450 me dikhaya gaya hai</span>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20American%20diamond%20necklace%20sets%20ke%20designs%20aur%20price%20bataiye." target="_blank" rel="noopener">WhatsApp par Price Poochhein</a></div>
+            <p>Necklace ke saath matching earrings aur tika — mint colour jaise soft shades me bhi.</p>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20American%20diamond%20necklace%20sets%20dekhne%20hain.%20Photo%20wala%20Design%2026%20%28Double-Layer%20AD%20Set%29%20pasand%20aaya%20hai%2C%20iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Price Poochhein</a></div>
         </article>
         <article class="card reveal" data-cat="sets">
           <div class="ph"><img src="media/db3e9a96cf2e.jpg" alt="Turquoise stone choker set with matching earrings at Kanak Jewels" loading="lazy" decoding="async"></div>
-          <div class="card-body"><span class="tag">Timeless Kundan Craft</span><h3>Tiyani Kundan · Moissanite</h3>
-            <p>Brilliant moissanite stones, exquisite kundan work — waterproof, sweat-proof aur lightweight comfort.</p>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Tiyani%20Kundan%20moissanite%20necklace%20ke%20designs%20aur%20price%20bataiye." target="_blank" rel="noopener">WhatsApp par Price Poochhein</a></div>
+          <div class="card-body"><span class="tag">Timeless Kundan Craft</span><h3>Tiyani Kundan</h3>
+            <p>Kundan work wale necklace designs — shaadi aur festival look ke liye chune hue pieces.</p>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Tiyani%20Kundan%20necklace%20designs%20dekhne%20hain.%20Photo%20wala%20Design%207%20%28Turquoise%20Choker%20Set%29%20pasand%20aaya%20hai%2C%20iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Price Poochhein</a></div>
         </article>
         <article class="card reveal" data-cat="sets">
           <div class="ph"><img src="media/fc691cf6aecc.jpg" alt="Gold-tone bridal choker set displayed at Kanak Jewels" loading="lazy" decoding="async"></div>
           <div class="card-body"><span class="tag">Shaadi Special</span><h3>Bridal &amp; Rajwadi Sets</h3>
             <p>Golden plating Rajwadi-style sets aur traditional pearl necklaces — dulhan ke look ke liye complete taiyaari.</p>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20bridal%20aur%20Rajwadi%20necklace%20sets%20ke%20designs%20aur%20price%20bataiye." target="_blank" rel="noopener">WhatsApp par Price Poochhein</a></div>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20bridal%20aur%20Rajwadi%20necklace%20sets%20dekhne%20hain.%20Photo%20wala%20Design%2033%20%28Gold-Tone%20Choker%20Set%29%20pasand%20aaya%20hai%2C%20iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Price Poochhein</a></div>
         </article>
         <article class="card reveal" data-cat="oxidised sets">
           <div class="ph"><img src="media/b12dc7b88ece.jpg" alt="Dark stone necklace set with matching earrings at Kanak Jewels" loading="lazy" decoding="async"></div>
           <div class="card-body"><span class="tag">Exquisite Craftsmanship</span><h3>Oxidised Jewellery</h3>
             <p>Oxidised necklace sets aur studs — ethnic outfit ke saath timeless elegance.</p>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20oxidised%20jewellery%20ke%20designs%20aur%20price%20bataiye." target="_blank" rel="noopener">WhatsApp par Price Poochhein</a></div>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20oxidised%20jewellery%20designs%20dekhne%20hain.%20Photo%20wala%20Design%2025%20%28Dark%20Stone%20Necklace%20Set%29%20pasand%20aaya%20hai%2C%20iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Price Poochhein</a></div>
         </article>
         <article class="card reveal" data-cat="rings">
           <div class="ph"><img src="media/aebb8f45e3c8.jpg" alt="Statement ring with mint-green centre stone held in hand at Kanak Jewels" loading="lazy" decoding="async"></div>
-          <div class="card-body"><span class="tag">Timeless Shine</span><h3>Anti-Tarnish Rings</h3>
-            <p>Premium stainless steel, waterproof aur sweat-proof finish — roz pehnein, chamak bani rahegi.</p>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20anti-tarnish%20rings%20ke%20designs%20aur%20price%20bataiye." target="_blank" rel="noopener">WhatsApp par Price Poochhein</a></div>
+          <div class="card-body"><span class="tag">Timeless Shine</span><h3>Rings</h3>
+            <p>Bade stone wali statement rings aur roz ke pehnaave ke designs — pasand aaye to WhatsApp par price poochhein.</p>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20rings%20ke%20designs%20dekhne%20hain.%20Photo%20wali%20Statement%20Ring%20%28mint-green%20stone%20wali%29%20pasand%20aayi%20hai%2C%20iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Price Poochhein</a></div>
         </article>
         <article class="card reveal" data-cat="bangles">
           <div class="ph"><img src="media/8240fa2ea95e.jpg" alt="Gold-tone bangles held in hand at Kanak Jewels" loading="lazy" decoding="async"></div>
           <div class="card-body"><span class="tag">Har Outfit Ke Liye</span><h3>Bangles &amp; Bracelets</h3>
             <p>Gold-tone, kundan aur stone-work bangles ke saath bracelets — har size aur har occasion ke options.</p>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20bangles%20aur%20bracelets%20ke%20designs%20aur%20price%20bataiye." target="_blank" rel="noopener">WhatsApp par Price Poochhein</a></div>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20bangles%20aur%20bracelets%20dekhne%20hain.%20Photo%20wala%20Design%2034%20%28Gold-Tone%20Bangles%29%20pasand%20aaya%20hai%2C%20iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Price Poochhein</a></div>
         </article>
         <article class="card reveal" data-cat="earrings">
           <div class="ph"><img src="media/a432fcadd4b9.jpg" alt="Gold-tone earrings held in hand at Kanak Jewels" loading="lazy" decoding="async"></div>
           <div class="card-body"><span class="tag">Traditional To Trendy</span><h3>Jhumke &amp; Danglers</h3>
             <p>Traditional jhumke, chandelier earrings aur silver replica danglers — har dress ke saath perfect pair.</p>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20jhumke%20aur%20dangler%20earrings%20ke%20designs%20aur%20price%20bataiye." target="_blank" rel="noopener">WhatsApp par Price Poochhein</a></div>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20jhumke%20aur%20dangler%20earrings%20dekhne%20hain.%20Photo%20wala%20Design%2027%20%28Gold-Tone%20Earrings%29%20pasand%20aaya%20hai%2C%20iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Price Poochhein</a></div>
         </article>
         <article class="card reveal" data-cat="sets">
           <div class="ph"><img src="media/424a07b418cc.jpg" alt="American diamond pendant necklace set with matching earrings at Kanak Jewels" loading="lazy" decoding="async"></div>
           <div class="card-body"><span class="tag">Devotional Elegance</span><h3>Pendant Necklaces</h3>
             <p>AD pendant sets aur diamond pendant necklaces — graceful, party-ready look ke liye.</p>
-            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20pendant%20necklaces%20ke%20designs%20aur%20price%20bataiye." target="_blank" rel="noopener">WhatsApp par Price Poochhein</a></div>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20pendant%20necklaces%20dekhne%20hain.%20Photo%20wala%20Design%208%20%28AD%20Pendant%20Set%29%20pasand%20aaya%20hai%2C%20iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par Price Poochhein</a></div>
         </article>
       </div>
     </div>
   </section>
-
-  <section class="alt" id="instagram">
+  <section class="alt" id="asli-designs">
     <div class="wrap">
       <div class="sec-head on-alt reveal">
         <div class="rule"></div>
-        <h2>Latest on <em>Instagram</em></h2>
-        <p class="hindi-sub">Naye designs sabse pehle yahin aate hain</p>
-        <p>Hamare Instagram <strong>@tandon.raksha</strong> par naye designs sabse pehle aate hain. Neeche kuch recent posts dekhiye — pasand aaye to screenshot WhatsApp par bhej dijiye.</p>
+        <h2>Asli Designs — <em>Dukaan Se Seedha</em></h2>
+        <p class="hindi-sub">Model Look ke baad, asli design bhi dekhiye</p>
+        <p>Ye saari photos hamari dukaan ke asli designs ki hain — koi sample photo nahi. Jo design pasand aaye, us par tap karke bada dekhein aur WhatsApp par usi design number se enquiry karein.</p>
       </div>
-      <div class="insta-grid">
-        <div class="embed-card reveal">
-          <div class="embed-box"><iframe src="https://www.instagram.com/p/Df8sxRCAigI/embed/" title="Kanak Jewels best picks — Instagram post" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer" loading="lazy" scrolling="no"></iframe></div>
-          <div class="cap"><b>Best Picks Collection</b><span>Traditional necklace, Radha-Krishna pendant set, Rajwadi golden set aur earrings collection.</span>
-          <a href="https://www.instagram.com/p/Df8sxRCAigI/" target="_blank" rel="noopener">Instagram par post dekhein →</a></div>
-        </div>
-        <div class="embed-card reveal">
-          <div class="embed-box"><iframe src="https://www.instagram.com/p/Dgqu-n8ErVL/embed/" title="Moissanite Tiyani Kundan necklace — Instagram post" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer" loading="lazy" scrolling="no"></iframe></div>
-          <div class="cap"><b>Moissanite · Tiyani Kundan</b><span>“Timeless Kundan Craftsmanship. Modern Brilliance.” — waterproof, lightweight design.</span>
-          <a href="https://www.instagram.com/p/Dgqu-n8ErVL/" target="_blank" rel="noopener">Instagram par post dekhein →</a></div>
-        </div>
-        <div class="embed-card reveal">
-          <div class="embed-box"><iframe src="https://www.instagram.com/p/DflPlsdmcL8/embed/" title="American diamond necklace in mint colour — Instagram post" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer" loading="lazy" scrolling="no"></iframe></div>
-          <div class="cap"><b>AD Necklace · Mint Colour</b><span>“Sparkle With Grace” — American diamonds, anti-tarnish finish, premium quality.</span>
-          <a href="https://www.instagram.com/p/DflPlsdmcL8/" target="_blank" rel="noopener">Instagram par post dekhein →</a></div>
-        </div>
+      <div class="gal-grid">
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/d00599d69328.jpg" data-title="Design 28 · Gold-Tone Temple Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2028%20%28Gold-Tone%20Temple%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 28 bada karke dekhein"><img src="media/d00599d69328.jpg" alt="Gold-Tone Temple Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 28</span><h3>Gold-Tone Temple Necklace Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2028%20%28Gold-Tone%20Temple%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 28 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/96243aec86eb.jpg" data-title="Design 11 · Mint AD Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2011%20%28Mint%20AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 11 bada karke dekhein"><img src="media/96243aec86eb.jpg" alt="Mint AD Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 11</span><h3>Mint AD Necklace Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2011%20%28Mint%20AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 11 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/92955f73eb62.jpg" data-title="Design 20 · Emerald Double-Layer Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2020%20%28Emerald%20Double-Layer%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 20 bada karke dekhein"><img src="media/92955f73eb62.jpg" alt="Emerald Double-Layer Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 20</span><h3>Emerald Double-Layer Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2020%20%28Emerald%20Double-Layer%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 20 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/d18247403664.jpg" data-title="Design 10 · AD Choker Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2010%20%28AD%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 10 bada karke dekhein"><img src="media/d18247403664.jpg" alt="AD Choker Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 10</span><h3>AD Choker Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2010%20%28AD%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 10 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/fe3502497985.jpg" data-title="Design 12 · Pink AD Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2012%20%28Pink%20AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 12 bada karke dekhein"><img src="media/fe3502497985.jpg" alt="Pink AD Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 12</span><h3>Pink AD Necklace Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2012%20%28Pink%20AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 12 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/8effdbde961f.jpg" data-title="Design 26 · Double-Layer AD Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2026%20%28Double-Layer%20AD%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 26 bada karke dekhein"><img src="media/8effdbde961f.jpg" alt="Double-Layer AD Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 26</span><h3>Double-Layer AD Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2026%20%28Double-Layer%20AD%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 26 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/fc691cf6aecc.jpg" data-title="Design 33 · Gold-Tone Choker Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2033%20%28Gold-Tone%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 33 bada karke dekhein"><img src="media/fc691cf6aecc.jpg" alt="Gold-Tone Choker Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 33</span><h3>Gold-Tone Choker Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2033%20%28Gold-Tone%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 33 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/db3e9a96cf2e.jpg" data-title="Design 7 · Turquoise Choker Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%207%20%28Turquoise%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 7 bada karke dekhein"><img src="media/db3e9a96cf2e.jpg" alt="Turquoise Choker Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 7</span><h3>Turquoise Choker Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%207%20%28Turquoise%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 7 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/424a07b418cc.jpg" data-title="Design 8 · AD Pendant Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%208%20%28AD%20Pendant%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 8 bada karke dekhein"><img src="media/424a07b418cc.jpg" alt="AD Pendant Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 8</span><h3>AD Pendant Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%208%20%28AD%20Pendant%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 8 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/0e3cd8547fed.jpg" data-title="Design 3 · Pastel Stone Choker Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%203%20%28Pastel%20Stone%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 3 bada karke dekhein"><img src="media/0e3cd8547fed.jpg" alt="Pastel Stone Choker Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 3</span><h3>Pastel Stone Choker Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%203%20%28Pastel%20Stone%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 3 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/c895eb38a341.jpg" data-title="Design 17 · AD Pendant Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2017%20%28AD%20Pendant%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 17 bada karke dekhein"><img src="media/c895eb38a341.jpg" alt="AD Pendant Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 17</span><h3>AD Pendant Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2017%20%28AD%20Pendant%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 17 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/5bca761f7427.jpg" data-title="Design 22 · AD Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2022%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 22 bada karke dekhein"><img src="media/5bca761f7427.jpg" alt="AD Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 22</span><h3>AD Necklace Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2022%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 22 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/b12dc7b88ece.jpg" data-title="Design 25 · Dark Stone Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2025%20%28Dark%20Stone%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 25 bada karke dekhein"><img src="media/b12dc7b88ece.jpg" alt="Dark Stone Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 25</span><h3>Dark Stone Necklace Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2025%20%28Dark%20Stone%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 25 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/d99b6c5b2f27.jpg" data-title="Design 1 · AD Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%201%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 1 bada karke dekhein"><img src="media/d99b6c5b2f27.jpg" alt="AD Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 1</span><h3>AD Necklace Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%201%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 1 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/e39127f9e8ea.jpg" data-title="Design 2 · AD Pendant Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%202%20%28AD%20Pendant%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 2 bada karke dekhein"><img src="media/e39127f9e8ea.jpg" alt="AD Pendant Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 2</span><h3>AD Pendant Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%202%20%28AD%20Pendant%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 2 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/46ac8c73216a.jpg" data-title="Design 4 · Gold-Tone Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%204%20%28Gold-Tone%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 4 bada karke dekhein"><img src="media/46ac8c73216a.jpg" alt="Gold-Tone Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 4</span><h3>Gold-Tone Necklace Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%204%20%28Gold-Tone%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 4 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/094f7a1b80c6.jpg" data-title="Design 6 · Gold-Tone Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%206%20%28Gold-Tone%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 6 bada karke dekhein"><img src="media/094f7a1b80c6.jpg" alt="Gold-Tone Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 6</span><h3>Gold-Tone Necklace Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%206%20%28Gold-Tone%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 6 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/299c371b0398.jpg" data-title="Design 14 · Emerald AD Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2014%20%28Emerald%20AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 14 bada karke dekhein"><img src="media/299c371b0398.jpg" alt="Emerald AD Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 14</span><h3>Emerald AD Necklace Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2014%20%28Emerald%20AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 14 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/0ddf9de1ae70.jpg" data-title="Design 15 · AD Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2015%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 15 bada karke dekhein"><img src="media/0ddf9de1ae70.jpg" alt="AD Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 15</span><h3>AD Necklace Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2015%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 15 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/351faf912822.jpg" data-title="Design 16 · AD Choker Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2016%20%28AD%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 16 bada karke dekhein"><img src="media/351faf912822.jpg" alt="AD Choker Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 16</span><h3>AD Choker Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2016%20%28AD%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 16 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/d04a6634465b.jpg" data-title="Design 18 · AD Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2018%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 18 bada karke dekhein"><img src="media/d04a6634465b.jpg" alt="AD Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 18</span><h3>AD Necklace Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2018%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 18 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/e8a9fcb06d01.jpg" data-title="Design 19 · AD Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2019%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 19 bada karke dekhein"><img src="media/e8a9fcb06d01.jpg" alt="AD Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 19</span><h3>AD Necklace Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2019%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 19 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/e4d7c63e5076.jpg" data-title="Design 21 · AD Choker Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2021%20%28AD%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 21 bada karke dekhein"><img src="media/e4d7c63e5076.jpg" alt="AD Choker Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 21</span><h3>AD Choker Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2021%20%28AD%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 21 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/7ab6d7e8ae60.jpg" data-title="Design 23 · AD Choker Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2023%20%28AD%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 23 bada karke dekhein"><img src="media/7ab6d7e8ae60.jpg" alt="AD Choker Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 23</span><h3>AD Choker Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2023%20%28AD%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 23 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/7f02354d2209.jpg" data-title="Design 24 · AD Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2024%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 24 bada karke dekhein"><img src="media/7f02354d2209.jpg" alt="AD Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 24</span><h3>AD Necklace Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2024%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 24 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/e4129d131786.jpg" data-title="Design 29 · AD Teardrop Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2029%20%28AD%20Teardrop%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 29 bada karke dekhein"><img src="media/e4129d131786.jpg" alt="AD Teardrop Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 29</span><h3>AD Teardrop Necklace Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2029%20%28AD%20Teardrop%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 29 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/bb0971b1fbf1.jpg" data-title="Design 30 · Pearl Necklace" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2030%20%28Pearl%20Necklace%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 30 bada karke dekhein"><img src="media/bb0971b1fbf1.jpg" alt="Pearl Necklace — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 30</span><h3>Pearl Necklace</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2030%20%28Pearl%20Necklace%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 30 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/1bca9d243aed.jpg" data-title="Design 31 · Pendant Necklace" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2031%20%28Pendant%20Necklace%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 31 bada karke dekhein"><img src="media/1bca9d243aed.jpg" alt="Pendant Necklace — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 31</span><h3>Pendant Necklace</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2031%20%28Pendant%20Necklace%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 31 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/9392337fd736.jpg" data-title="Design 32 · AD Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2032%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 32 bada karke dekhein"><img src="media/9392337fd736.jpg" alt="AD Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 32</span><h3>AD Necklace Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2032%20%28AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 32 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/2d3b2e7fdec0.jpg" data-title="Design 5 · Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%205%20%28Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 5 bada karke dekhein"><img src="media/2d3b2e7fdec0.jpg" alt="Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 5</span><h3>Necklace Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%205%20%28Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 5 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/935106b55fe9.jpg" data-title="Design 13 · Necklace Set" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2013%20%28Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 13 bada karke dekhein"><img src="media/935106b55fe9.jpg" alt="Necklace Set — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 13</span><h3>Necklace Set</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2013%20%28Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 13 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/a432fcadd4b9.jpg" data-title="Design 27 · Gold-Tone Earrings" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2027%20%28Gold-Tone%20Earrings%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 27 bada karke dekhein"><img src="media/a432fcadd4b9.jpg" alt="Gold-Tone Earrings — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 27</span><h3>Gold-Tone Earrings</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2027%20%28Gold-Tone%20Earrings%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 27 ki WhatsApp enquiry</a></div>
+        </article>
+        <article class="gal-card">
+          <button class="ph" type="button" data-lb="media/8240fa2ea95e.jpg" data-title="Design 34 · Gold-Tone Bangles" data-wa="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2034%20%28Gold-Tone%20Bangles%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." aria-label="Design 34 bada karke dekhein"><img src="media/8240fa2ea95e.jpg" alt="Gold-Tone Bangles — asli design, Kanak Jewels dukaan se" loading="lazy" decoding="async"></button>
+          <div class="gal-body"><span class="gal-tag">Design 34</span><h3>Gold-Tone Bangles</h3>
+            <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2034%20%28Gold-Tone%20Bangles%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Design 34 ki WhatsApp enquiry</a></div>
+        </article>
       </div>
-      <div class="insta-cta reveal">
-        <p>Naye designs, festival collection aur offers ke liye follow karein — <span class="handle">@tandon.raksha</span></p>
-        <a class="btn btn-gold" href="https://www.instagram.com/tandon.raksha/" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
-          Instagram par Follow Karein
-        </a>
+      <div class="vid-head reveal" id="videos">
+        <h3>Video Me Dekhein — <em>Asli Chamak</em></h3>
+        <p>Designs ko video me dekhiye — chamak aur finishing bilkul waisi, jaisi dukaan par dikhegi. Sound aur badi screen ke liye video par tap karein.</p>
+      </div>
+      <div class="vid-strip" aria-label="Design videos">
+        <div class="vid-card"><video src="media/35e0e984ecee.mp4" poster="media/213a6c3edda6.jpg" muted loop playsinline autoplay preload="none" aria-label="Temple Necklace Set video"></video><div class="vcap"><b>Temple Necklace Set</b>Dukaan par asli chamak<br><a class="vid-ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20video%20wala%20design%20pasand%20aaya%20hai%3A%20Temple%20Necklace%20Set.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par is design ki enquiry →</a></div></div>
+        <div class="vid-card"><video src="media/0d34b679c0ba.mp4" poster="media/46979224435f.jpg" muted loop playsinline autoplay preload="none" aria-label="Green Pendant Set video"></video><div class="vcap"><b>Green Pendant Set</b>Paas se design dekhein<br><a class="vid-ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20video%20wala%20design%20pasand%20aaya%20hai%3A%20Green%20Pendant%20Set.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par is design ki enquiry →</a></div></div>
+        <div class="vid-card"><video src="media/5cd00b17c556.mp4" poster="media/a96de2a00742.jpg" muted loop playsinline autoplay preload="none" aria-label="Gold-Tone Temple Necklace video"></video><div class="vcap"><b>Gold-Tone Temple Necklace</b>Haath me lekar look<br><a class="vid-ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20video%20wala%20design%20pasand%20aaya%20hai%3A%20Gold-Tone%20Temple%20Necklace.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par is design ki enquiry →</a></div></div>
+        <div class="vid-card"><video src="media/1858f2feaf9a.mp4" poster="media/39b47ebd398e.jpg" muted loop playsinline autoplay preload="none" aria-label="Gold-Tone Bangles video"></video><div class="vcap"><b>Gold-Tone Bangles</b>Choodiyon ki chamak<br><a class="vid-ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20video%20wala%20design%20pasand%20aaya%20hai%3A%20Gold-Tone%20Bangles.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par is design ki enquiry →</a></div></div>
+        <div class="vid-card"><video src="media/2fd7df19db6b.mp4" poster="media/bfe752d2a0a9.jpg" muted loop playsinline autoplay preload="none" aria-label="Broad Gold Bangles video"></video><div class="vcap"><b>Broad Gold Bangles</b>Bridal look ke liye<br><a class="vid-ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20video%20wala%20design%20pasand%20aaya%20hai%3A%20Broad%20Gold%20Bangles.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par is design ki enquiry →</a></div></div>
+        <div class="vid-card"><video src="media/e022f2bd1ab5.mp4" poster="media/aebb8f45e3c8.jpg" muted loop playsinline autoplay preload="none" aria-label="Statement Ring video"></video><div class="vcap"><b>Statement Ring</b>Mint stone ke saath<br><a class="vid-ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20video%20wala%20design%20pasand%20aaya%20hai%3A%20Statement%20Ring.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par is design ki enquiry →</a></div></div>
+        <div class="vid-card"><video src="media/279d57ba633a.mp4" poster="media/7a776a99b1d7.jpg" muted loop playsinline autoplay preload="none" aria-label="Flower Ring video"></video><div class="vcap"><b>Flower Ring</b>Green stone design<br><a class="vid-ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20video%20wala%20design%20pasand%20aaya%20hai%3A%20Flower%20Ring.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par is design ki enquiry →</a></div></div>
+        <div class="vid-card"><video src="media/c8aef731cd6f.mp4" poster="media/c5993fab895d.jpg" muted loop playsinline autoplay preload="none" aria-label="Mangalsutra Designs video"></video><div class="vcap"><b>Mangalsutra Designs</b>Roz ke pehnaave ke liye<br><a class="vid-ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20video%20wala%20design%20pasand%20aaya%20hai%3A%20Mangalsutra%20Designs.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">WhatsApp par is design ki enquiry →</a></div></div>
       </div>
     </div>
   </section>
-
-  <section id="craftsmanship">
-    <div class="wrap">
-      <div class="craft-grid">
-        <div class="craft-img reveal">
-          <div class="arch"><img src="media/db3e9a96cf2e.jpg" alt="Turquoise stone choker set showing detailed stone setting and matching earrings" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="craft-copy reveal">
-          <div class="rule"></div>
-          <h2>Craftsmanship jo <em>dikhe,</em> daam jo <em>saaf</em> ho</h2>
-          <p>Har design me wohi detailing jo asli jewellery ko khaas banati hai — kundan ki safai, stones ki setting aur finish ki chamak. Isiliye Kanak Jewels ka look shahi hai, par daam imaandaar.</p>
-          <div class="craft-list">
-            <div class="craft-item"><span class="n">01</span><div><h3>Hand-Finished Look</h3><p>Temple work, kundan aur stone setting me bareek detailing — paas se dekho to bhi premium lage.</p></div></div>
-            <div class="craft-item"><span class="n">02</span><div><h3>Anti-Tarnish, Waterproof Finish</h3><p>AD sets aur rings par anti-tarnish finish; kai designs waterproof aur sweat-proof bhi hain, taaki chamak lambe samay tak bani rahe.</p></div></div>
-            <div class="craft-item"><span class="n">03</span><div><h3>Halka, Comfortable Pehnawa</h3><p>Moissanite aur Tiyani Kundan designs lightweight hain — poore function me araam se pehne ja sakte hain.</p></div></div>
-          </div>
-        </div>
-      </div>
-      <div class="price-panel reveal">
-        <h3>Shahi look, <em>imaandaar daam</em></h3>
-        <p>Hum daam chhupate nahi hain. Jo design Instagram par price ke saath dikhaya gaya hai, wohi yahan bhi likha hai — jaise American diamond set <strong>₹1,450</strong> (Instagram par). Baaki designs ka sahi daam WhatsApp par ek message me mil jayega, bina dukaan aaye.</p>
-        <div class="trust-two">
-          <div><b>Daam pehle, faisla baad me</b><span>WhatsApp par design bhejein, price aur availability pehle confirm karein — phir araam se decide karein.</span></div>
-          <div><b>Jo dikhta hai, wahi milta hai</b><span>Design pasand aaye to dukaan par aakar haath me lekar bhi dekh sakte hain, phir hi lein.</span></div>
-        </div>
-        <a class="btn btn-wa" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ke%20designs%20ke%20price%20jaanne%20hain." target="_blank" rel="noopener">WhatsApp par Daam Poochhein</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="why">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div class="rule"></div>
-        <h2>Why <em>Kanak Jewels?</em></h2>
-        <p class="hindi-sub">Shastri Nagar ke customers humein isiliye pasand karte hain</p>
-      </div>
-      <div class="why-grid">
-        <div class="why-item reveal"><span class="n">01</span><div><h3>Beautiful Designs</h3><p>Bridal se daily wear tak, har taste ke liye chune hue designs.</p></div></div>
-        <div class="why-item reveal"><span class="n">02</span><div><h3>Fair Prices</h3><p>Shahi look, imaandaar daam — imitation jewellery bina zyada kharche ke.</p></div></div>
-        <div class="why-item reveal"><span class="n">03</span><div><h3>Wide Choice</h3><p>AD sets, kundan, oxidised, rings, bangles — ek hi dukaan, poori taiyaari.</p></div></div>
-        <div class="why-item reveal"><span class="n">04</span><div><h3>Great Quality</h3><p>Anti-tarnish aur waterproof finishes, taaki chamak lambe samay tak bane.</p></div></div>
-        <div class="why-item reveal"><span class="n">05</span><div><h3>Friendly &amp; Helpful</h3><p>Design chunne me madad chahiye? WhatsApp karein ya dukaan par aa jaiye.</p></div></div>
-        <div class="why-item reveal"><span class="n">06</span><div><h3>Honest &amp; Reliable</h3><p>Jo dikhta hai, wahi milta hai — isiliye customers baar-baar lautte hain.</p></div></div>
-      </div>
-      <div class="reviews-band reveal">
-        <div class="stars">★★★★★</div>
-        <h3>Happy Shoppers, Five-Star Reviews</h3>
-        <p>Kanak Jewels ko Google par <strong>40+ five-star reviews</strong> mil chuke hain. Aap bhi dukaan par aakar designs haath me lekar dekhiye, phir araam se decide kijiye.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="alt" id="occasions">
+  <section id="occasions">
     <div class="wrap">
       <div class="sec-head on-alt reveal">
         <div class="rule"></div>
@@ -924,16 +968,12 @@ try{
         <p class="hindi-sub">Dulhan se lekar guest tak, festival se daily wear tak</p>
       </div>
       <div class="occ-grid">
-        <div class="occ-item reveal"><img src="media/d00599d69328.jpg" alt="Gold temple bridal necklace set at Kanak Jewels" loading="lazy" decoding="async"><div class="shade"></div>
-          <div class="txt"><h3>Shaadi &amp; Bridal</h3><p>Full bridal sets, matching jhumke aur bangles — dulhan ke look ki complete taiyaari.</p></div></div>
-        <div class="occ-item reveal"><img src="media/8240fa2ea95e.jpg" alt="Festive gold-tone bangles at Kanak Jewels" loading="lazy" decoding="async"><div class="shade"></div>
-          <div class="txt"><h3>Dhanteras &amp; Festival</h3><p>Dhanteras, Diwali, Teej, Karwa Chauth — chamakdaar designs jo photos me bhi shandaar lagein.</p></div></div>
-        <div class="occ-item reveal"><img src="media/094f7a1b80c6.jpg" alt="Delicate gold-tone necklace set for daily and party wear" loading="lazy" decoding="async"><div class="shade"></div>
-          <div class="txt"><h3>Daily &amp; Party Wear</h3><p>Halke, comfortable anti-tarnish pieces — office, ghar aur party, teeno ke liye.</p></div></div>
+        <div class="occ-item reveal"><img src="media/d00599d69328.jpg" alt="Gold-tone temple bridal necklace set at Kanak Jewels" loading="lazy" decoding="async"><div class="txt"><h3>Shaadi &amp; Bridal</h3><p>Full bridal sets, matching jhumke aur bangles — dulhan ke look ki complete taiyaari.</p></div></div>
+        <div class="occ-item reveal"><img src="media/8240fa2ea95e.jpg" alt="Festive gold-tone bangles at Kanak Jewels" loading="lazy" decoding="async"><div class="txt"><h3>Wedding Season &amp; Festival</h3><p>Wedding Season, Diwali, Teej, Karwa Chauth — chamakdaar designs jo photos me bhi shandaar lagein.</p></div></div>
+        <div class="occ-item reveal"><img src="media/094f7a1b80c6.jpg" alt="Delicate gold-tone necklace set for daily and party wear" loading="lazy" decoding="async"><div class="txt"><h3>Daily &amp; Party Wear</h3><p>Roz ke pehnaave aur party ke liye chune hue pieces — office, ghar aur party, teeno ke liye.</p></div></div>
       </div>
     </div>
   </section>
-
   <section class="alt" id="gifting">
     <div class="wrap">
       <div class="gift-panel reveal">
@@ -953,7 +993,66 @@ try{
       </div>
     </div>
   </section>
-
+  <section id="instagram">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="rule"></div>
+        <h2>Latest on <em>Instagram</em></h2>
+        <p class="hindi-sub">Naye designs sabse pehle yahin aate hain</p>
+        <p>Hamare Instagram <strong>@tandon.raksha</strong> par naye designs sabse pehle aate hain. Neeche kuch recent posts dekhiye — pasand aaye to screenshot WhatsApp par bhej dijiye.</p>
+      </div>
+      <div class="insta-grid">
+        <div class="embed-card reveal">
+          <div class="embed-box"><iframe src="https://www.instagram.com/p/Df8sxRCAigI/embed/" title="Kanak Jewels best picks — Instagram post" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer" loading="lazy" scrolling="no"></iframe></div>
+          <div class="cap"><b>Best Picks Collection</b><span>Traditional necklace, Radha-Krishna pendant set, Rajwadi golden set aur earrings collection.</span>
+          <a href="https://www.instagram.com/p/Df8sxRCAigI/" target="_blank" rel="noopener">Instagram par post dekhein →</a></div>
+        </div>
+        <div class="embed-card reveal">
+          <div class="embed-box"><iframe src="https://www.instagram.com/p/DflPlsdmcL8/embed/" title="American diamond necklace in mint colour — Instagram post" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer" loading="lazy" scrolling="no"></iframe></div>
+          <div class="cap"><b>AD Necklace · Mint Colour</b><span>“Sparkle With Grace” — American diamond necklace set, mint colour me.</span>
+          <a href="https://www.instagram.com/p/DflPlsdmcL8/" target="_blank" rel="noopener">Instagram par post dekhein →</a></div>
+        </div>
+      </div>
+      <div class="insta-cta reveal">
+        <p>Naye designs, festival collection aur offers ke liye follow karein — <span class="handle">@tandon.raksha</span></p>
+        <a class="btn btn-gold" href="https://www.instagram.com/tandon.raksha/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+          Instagram par Follow Karein
+        </a>
+      </div>
+    </div>
+  </section>
+  <section class="alt" id="trust">
+    <div class="wrap">
+      <div class="sec-head on-alt reveal">
+        <div class="rule"></div>
+        <h2>Craftsmanship jo <em>dikhe,</em> daam jo <em>saaf</em> ho</h2>
+        <p class="hindi-sub">Isiliye Shastri Nagar ke customers Kanak Jewels chunte hain</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-item reveal"><span class="n">01</span><div><h3>Hand-Finished Look</h3><p>Temple work, kundan aur stone setting me bareek detailing — paas se dekho to bhi premium lage.</p></div></div>
+        <div class="why-item reveal"><span class="n">02</span><div><h3>Shahi Look, Imaandaar Daam</h3><p>Daam chhupate nahi hain — WhatsApp par design bhejein, price aur availability pehle confirm karein, phir araam se decide karein.</p></div></div>
+        <div class="why-item reveal"><span class="n">03</span><div><h3>Ek Dukaan, Poori Taiyaari</h3><p>AD sets, Tiyani Kundan, oxidised, rings, bangles — bridal se daily wear tak, har taste ke designs.</p></div></div>
+        <div class="why-item reveal"><span class="n">04</span><div><h3>Jo Dikhta Hai, Wahi Milta Hai</h3><p>Design dukaan par haath me lekar dekhiye, phir hi lein — isiliye customers baar-baar lautte hain.</p></div></div>
+      </div>
+      <div class="sec-cta reveal"><a class="btn btn-wa" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ke%20designs%20ke%20price%20jaanne%20hain." target="_blank" rel="noopener">WhatsApp par Daam Poochhein</a></div>
+    </div>
+  </section>
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="rule"></div>
+        <h2>Customers kya <em>kehte hain</em></h2>
+        <p class="hindi-sub">Google reviews me padhiye, phir dukaan par aakar khud dekhiye</p>
+      </div>
+      <div class="reviews-band reveal" style="margin-top:0">
+        <div class="stars">★★★★★</div>
+        <h3>Happy Shoppers, Five-Star Reviews</h3>
+        <p>Kanak Jewels ko Google par <strong>40+ five-star reviews</strong> mil chuke hain. Reviews Google par khud padhiye — hum yahan koi review bana kar nahi dikhate.</p>
+        <div class="sec-cta"><a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&amp;query=Kanak+Jewels+Shop+No.+10+Shastri+Nagar+Post+Office+Jaipur+302016" target="_blank" rel="noopener">Google par Reviews Dekhein →</a></div>
+      </div>
+    </div>
+  </section>
   <section id="visit">
     <div class="wrap">
       <div class="sec-head reveal">
@@ -977,20 +1076,40 @@ try{
             </a>
             <a class="btn btn-wa" href="https://wa.me/919660022092?text=Namaste%2C%20main%20Kanak%20Jewels%20dukaan%20par%20aana%20chahta%2Fchahti%20hu." target="_blank" rel="noopener">WhatsApp Karein</a>
           </div>
-          <a class="phone-big" href="tel:+919660022092">☎ 96600 22092</a>
+          <a class="phone-big" href="tel:+919660022092"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>96600 22092</a>
         </div>
-        <div class="map-box reveal">
-          <iframe src="https://www.google.com/maps?q=Kanak+Jewels+Shop+No.+10+Shastri+Nagar+Post+Office+Jaipur+302016&amp;output=embed" title="Kanak Jewels location map — Shastri Nagar, Jaipur" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="map-box reveal" id="mapBox">
+          <div class="map-placeholder" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            <b>Kanak Jewels</b><span>Map load ho raha hai…</span>
+          </div>
+          <iframe id="mapFrame" src="https://www.google.com/maps?q=Kanak+Jewels+Shop+No.+10+Shastri+Nagar+Post+Office+Jaipur+302016&amp;output=embed" title="Kanak Jewels location map — Shastri Nagar, Jaipur" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
       </div>
       <figure class="shop-front reveal">
         <img src="media/ade2b738e07c.jpg" alt="Kanak Jewels dukaan ka asli front — laal KANAK JEWELS board ke saath, Shastri Nagar Post Office ke saamne, Jaipur" loading="lazy" decoding="async">
-        <div class="shade" aria-hidden="true"></div>
         <figcaption>
           <b>Hamari Dukaan — <em>Shastri Nagar</em></b>
           <span>Laal KANAK JEWELS board dekh kar pehchan lein — Shop No. 10, Post Office ke bilkul saamne. Aaiye, designs haath me lekar dekhiye.</span>
         </figcaption>
       </figure>
+    </div>
+  </section>
+  <section class="alt" id="policy">
+    <div class="wrap">
+      <div class="sec-head on-alt reveal">
+        <div class="rule"></div>
+        <h2>Exchange &amp; <em>Refund Policy</em></h2>
+        <p class="hindi-sub">Kharidne se pehle shartein saaf-saaf jaan lein</p>
+        <p>Exchange ya refund ki exact shartein dukaan ki policy ke hisaab se hongi. Isliye kharidne se pehle WhatsApp par ya dukaan par aakar shartein confirm kar lein — taaki baad me koi confusion na ho.</p>
+      </div>
+      <div class="policy-grid">
+        <div class="policy-item reveal"><span class="n">01</span><div><h3>Pehle Confirm Karein</h3><p>Design lete samay hi poochh lein ki exchange ya refund hoga ya nahi, aur kis condition me hoga. Jo shart us samay batayi jayegi, wahi lagu hogi.</p></div></div>
+        <div class="policy-item reveal"><span class="n">02</span><div><h3>Bill Sambhal Kar Rakhein</h3><p>Kharid ka bill sambhal kar rakhein. Kisi bhi exchange, refund ya madad ke liye bill ke saath dukaan par aana sabse aasan rahega.</p></div></div>
+        <div class="policy-item reveal"><span class="n">03</span><div><h3>Design Number Note Karein</h3><p>Har design ka number website par diya hai aur WhatsApp enquiry me apne aap chala jata hai. Wahi number batane se dukaan ko turant samajh aa jayega ki aap kis design ki baat kar rahe hain.</p></div></div>
+        <div class="policy-item reveal"><span class="n">04</span><div><h3>Koi Dikkat Ho To Pehle Baat Karein</h3><p>Koi bhi dikkat ya sawaal ho to pehle WhatsApp ya call par baat kar lein, phir dukaan aayein. Timing subah 10:30 se raat 8:00 tak hai.</p></div></div>
+      </div>
+      <div class="sec-cta reveal"><a class="btn btn-wa" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ki%20exchange%20aur%20refund%20policy%20ki%20shartein%20jaanni%20hain.%20Kripya%20bataiye." target="_blank" rel="noopener">WhatsApp par Policy Poochhein</a></div>
     </div>
   </section>
 </main>
@@ -1000,9 +1119,10 @@ try{
     <div class="fbrand">Kanak Jewels</div>
     <div class="fsub">Shastri Nagar · Jaipur</div>
     <p>Shahi chamak, har occasion ke liye — bina sone ke daam ke.<br>
-    American Diamond Sets · Tiyani Kundan · Oxidised Jewellery · Anti-Tarnish Rings · Bangles · Bridal Designs<br>
+    American Diamond Sets · Tiyani Kundan · Oxidised Jewellery · Rings · Bangles · Bridal Designs<br>
     Shop No. 10, Shastri Nagar Post Office ke Saamne, Jaipur — 302016<br>
     <a href="tel:+919660022092">96600 22092</a> · <a href="https://www.instagram.com/tandon.raksha/" target="_blank" rel="noopener">Instagram @tandon.raksha</a></p>
+    <nav class="footer-nav" aria-label="Footer"><a href="#bestsellers">Bestsellers</a><a href="#categories">Categories</a><a href="#asli-designs">Saare Designs</a><a href="#videos">Videos</a><a href="#reviews">Reviews</a><a href="#visit">Dukaan / Address</a><a href="#policy">Exchange &amp; Refund Policy</a></nav>
   </div>
 </footer>
 
@@ -1105,8 +1225,8 @@ try{
       if (!heroImg || !heroSec) return;
       var r = heroSec.getBoundingClientRect();
       if (r.bottom < 0 || r.top > window.innerHeight) return;
-      var shift = Math.max(-26, Math.min(26, -r.top * 0.07));
-      heroImg.style.transform = 'translateY(' + shift.toFixed(1) + 'px) scale(1.1)';
+      var shift = Math.max(-12, Math.min(12, -r.top * 0.04));
+      heroImg.style.transform = 'translateY(' + shift.toFixed(1) + 'px) scale(1.04)';
     }
     window.addEventListener('scroll', function(){
       if (!ticking) { ticking = true; requestAnimationFrame(parallax); }
@@ -1187,6 +1307,21 @@ try{
       });},{threshold:0.25});
       vids.forEach(function(v){vio.observe(v);});
     }
+  })();
+
+  /* ---- Top three-line menu: khule, link/Esc/bahar tap par band ---- */
+  (function(){
+    var btn=document.getElementById('menuBtn'),panel=document.getElementById('menuPanel');
+    if(!btn||!panel)return;
+    function setOpen(open){
+      panel.classList.toggle('open',open);
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.setAttribute('aria-label',open?'Menu band karein':'Menu kholein — categories aur sections');
+    }
+    btn.addEventListener('click',function(e){e.stopPropagation();setOpen(!panel.classList.contains('open'));});
+    panel.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setOpen(false);});});
+    document.addEventListener('click',function(e){if(panel.classList.contains('open')&&!panel.contains(e.target))setOpen(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')setOpen(false);});
   })();
   var track = document.getElementById('marqueeTrack');
   if (track) track.innerHTML += track.innerHTML;
@@ -1269,6 +1404,22 @@ try{
   if ('IntersectionObserver' in window) {
     new IntersectionObserver(function(entries){ entries.forEach(function(e){ e.isIntersecting ? start() : stop(); }); }).observe(canvas);
   }
+
+  /* ---- Category tiles filter the collection below + map placeholder ---- */
+  (function(){
+    document.querySelectorAll('[data-goto-filter]').forEach(function(tile){
+      tile.addEventListener('click',function(){
+        var f=tile.getAttribute('data-goto-filter');
+        var chip=document.querySelector('.chip[data-filter="'+f+'"]');
+        if(chip)chip.click();
+      });
+    });
+    /* Maroon placeholder until the map iframe actually loads */
+    var frame=document.getElementById('mapFrame'),box=document.getElementById('mapBox');
+    if(frame&&box){
+      frame.addEventListener('load',function(){box.classList.add('loaded');});
+    }
+  })();
 })();
 </script>
 </body>
