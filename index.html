@@ -3,7 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="site-version" content="2026-12-30-58b">
+<meta name="site-version" content="2026-12-30-58c">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-10R0P301XM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-10R0P301XM');
+</script>
 <script>
 /* Intro gate: runs before first paint so there is no hero flash.
    No JS / reduced motion => no intro, page content shows immediately.
@@ -1991,7 +1999,7 @@ try{
 <div id="lightbox" role="dialog" aria-modal="true" aria-label="Design bada karke dekhein">
   <button class="lb-close" type="button" aria-label="Band karein">✕</button>
   <div class="lb-in">
-    <img id="lbImg" src="media/d00599d69328.jpg" alt="">
+    <img id="lbImg" src="media/d00599d69328.jpg" alt="" loading="lazy" decoding="async">
     <div class="lb-title" id="lbTitle"></div>
     <div class="lb-claim" id="lbClaim" hidden></div>
     <div class="lb-row">
@@ -2453,7 +2461,7 @@ try{
         });
         cats.forEach(function(c){
           var b=document.createElement('button');b.type='button';b.className='result-row';
-          b.innerHTML='<img src="'+c.img+'" alt=""><span><small>'+c.label+'</small><b>'+c.name+'</b></span><span class="arr" aria-hidden="true">→</span>';
+          b.innerHTML='<img src="'+c.img+'" alt="" loading="lazy" decoding="async"><span><small>'+c.label+'</small><b>'+c.name+'</b></span><span class="arr" aria-hidden="true">→</span>';
           b.addEventListener('click',function(){closeSheets();setNav('shop');applyFilter(c.filter);});
           results.appendChild(b);
         });
@@ -2465,7 +2473,7 @@ try{
       }
       list.forEach(function(d){
         var b=document.createElement('button');b.type='button';b.className='result-row';
-        b.innerHTML='<img src="'+d.img+'" alt=""><span><small>Design '+d.num+'</small><b>'+d.name+'</b></span><span class="arr" aria-hidden="true">→</span>';
+        b.innerHTML='<img src="'+d.img+'" alt="" loading="lazy" decoding="async"><span><small>Design '+d.num+'</small><b>'+d.name+'</b></span><span class="arr" aria-hidden="true">→</span>';
         b.addEventListener('click',function(){goToDesign(d);});
         results.appendChild(b);
       });
@@ -2506,7 +2514,7 @@ try{
       saved.forEach(function(d){
         lines.push('• Design '+d.num+' — '+d.name);
         var row=document.createElement('div');row.className='saved-row';
-        row.innerHTML='<img src="'+d.img+'" alt=""><span><small>Design '+d.num+'</small><b>'+d.name+'</b></span>';
+        row.innerHTML='<img src="'+d.img+'" alt="" loading="lazy" decoding="async"><span><small>Design '+d.num+'</small><b>'+d.name+'</b></span>';
         var acts=document.createElement('span');acts.className='acts';
         var view=document.createElement('button');view.type='button';view.textContent='Dekhein';
         view.addEventListener('click',function(){goToDesign(d);});
