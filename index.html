@@ -21,6 +21,17 @@ try{
 <meta property="og:title" content="Kanak Jewels — Shastri Nagar, Jaipur">
 <meta property="og:description" content="AD necklace sets, Tiyani Kundan, oxidised jewellery, anti-tarnish rings, bangles & bridal designs. 40+ five-star Google reviews.">
 <meta property="og:type" content="website">
+<link rel="canonical" href="https://kanak-jewels-jaipur.vercel.app/">
+<meta property="og:url" content="https://kanak-jewels-jaipur.vercel.app/">
+<meta property="og:image" content="https://kanak-jewels-jaipur.vercel.app/media/2c57fb575099.jpg">
+<meta property="og:image:alt" content="Kanak Jewels temple necklace set, Shastri Nagar Jaipur">
+<meta property="og:locale" content="hi_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kanak Jewels — Shastri Nagar, Jaipur">
+<meta name="twitter:description" content="AD sets, Tiyani Kundan, oxidised jewellery, bridal designs. WhatsApp: 96600 22092">
+<meta name="twitter:image" content="https://kanak-jewels-jaipur.vercel.app/media/2c57fb575099.jpg">
+<meta name="robots" content="index, follow">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -408,6 +419,41 @@ try{
   @media (max-width:1020px){.gal-grid{grid-template-columns:repeat(3,1fr)}}
   @media (max-width:680px){.gal-grid{grid-template-columns:repeat(2,1fr);gap:12px}.gal-body{padding:11px 12px 13px}.gal-body h3{font-size:17.5px}.vid-card{flex-basis:172px}}
   @media (prefers-reduced-motion:reduce){.gal-card,.gal-card img{transition:none}.gal-card:hover{transform:none}}
+
+  /* ============ Model Look (AI model-worn) + Hindi/English mix ============ */
+  .model-look{position:absolute;z-index:4;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:7px;font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-3);background:rgba(36,7,16,.82);border:1px solid rgba(233,207,143,.55);border-radius:999px;padding:6px 13px;backdrop-filter:blur(6px)}
+  .model-look::before{content:"◆";font-size:8px;color:var(--gold-2)}
+  .hero-img .model-look{left:auto;right:16px;bottom:18px}
+  .hero-img img{object-position:50% 26%}
+  .intro-arch img{object-position:50% 26%}
+  .best-card .ph img{object-position:50% 30%}
+  .best-card .hindi-line{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19px;line-height:1.3;color:var(--gold-2)}
+  .best-card.featured .hindi-line{font-size:22px}
+  /* Pink wide card: portrait model photo beside the copy, poster-style */
+  .best-card.wide{flex-direction:row}
+  .best-card.wide .ph{flex:0 0 44%;min-height:340px}
+  .best-card.wide .ph img{object-position:50% 28%}
+  .best-card.wide .best-body{justify-content:center;padding:26px 28px}
+  .sec-head .hindi-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:21px;color:var(--gold-2);margin-top:6px}
+  /* Shop front photo in Visit */
+  .shop-front{position:relative;max-width:980px;margin:24px auto 0;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--maroon-2)}
+  .shop-front img{width:100%;aspect-ratio:16/8.2;object-fit:cover;object-position:50% 38%}
+  .shop-front::before{content:"";position:absolute;inset:12px;border:1px solid rgba(233,207,143,.4);border-radius:14px;z-index:1;pointer-events:none}
+  .shop-front .shade{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(36,7,16,.82) 66%,rgba(28,4,11,.97) 92%)}
+  .shop-front figcaption{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:24px 30px;text-shadow:0 2px 14px rgba(0,0,0,.65)}
+  .shop-front figcaption b{display:block;font-family:'Cormorant Garamond',serif;font-size:clamp(26px,4vw,36px);font-weight:600;line-height:1.15}
+  .shop-front figcaption b em{font-style:italic;color:var(--gold-2)}
+  .shop-front figcaption span{display:block;margin-top:4px;font-size:15px;font-weight:300;color:var(--ivory-dim)}
+  @media (max-width:680px){
+    .best-card.wide .ph{flex-basis:42%;min-height:270px}
+    .best-card.wide .best-body{padding:18px 16px}
+    .best-card .hindi-line{font-size:16.5px}
+    .best-card.featured .hindi-line{font-size:19px}
+    .hero-img .model-look{right:12px;bottom:14px}
+    .shop-front img{aspect-ratio:1/1.08;object-position:50% 22%}
+    .shop-front figcaption{padding:20px 22px}
+    .best-card.wide .model-look{font-size:10px;letter-spacing:.09em;padding:5px 10px;left:12px;bottom:12px;white-space:nowrap}
+  }
 </style>
 </head>
 <body>
@@ -417,7 +463,7 @@ try{
   <canvas id="introSparkles" aria-hidden="true"></canvas>
   <div class="intro-content">
     <div class="intro-frame">
-      <div class="intro-arch"><img src="media/d00599d69328.jpg" alt="" aria-hidden="true"></div>
+      <div class="intro-arch"><img src="media/95ee3e637ec9.jpg" alt="" aria-hidden="true"></div>
     </div>
     <div class="intro-eyebrow">Shastri Nagar · Jaipur</div>
     <div class="intro-name" aria-label="Kanak Jewels"><span style="--i:0" aria-hidden="true">K</span><span style="--i:1" aria-hidden="true">a</span><span style="--i:2" aria-hidden="true">n</span><span style="--i:3" aria-hidden="true">a</span><span style="--i:4" aria-hidden="true">k</span><span class="sp" style="--i:5" aria-hidden="true"></span><span style="--i:6" aria-hidden="true">J</span><span style="--i:7" aria-hidden="true">e</span><span style="--i:8" aria-hidden="true">w</span><span style="--i:9" aria-hidden="true">e</span><span style="--i:10" aria-hidden="true">l</span><span style="--i:11" aria-hidden="true">s</span></div>
@@ -445,7 +491,7 @@ try{
       <div>
         <div class="hero-eyebrow">Artificial · Imitation Jewellery</div>
         <h1>Har occasion ke liye <em>shahi chamak,</em> bina sone ke daam ke</h1>
-        <p class="lead">American diamond sets, Tiyani Kundan, oxidised jewellery aur anti-tarnish rings — Shastri Nagar ki apni dukaan <strong>Kanak Jewels</strong> par shaadi, festival aur daily wear ke latest designs dekhiye. Pasand aaye to seedha WhatsApp par enquiry karein.</p>
+        <p class="lead">American diamond sets, Tiyani Kundan, oxidised jewellery aur anti-tarnish rings — Shastri Nagar ki apni dukaan <strong>Kanak Jewels</strong> par shaadi, festival aur daily wear ke latest designs <strong>model par pehne hue</strong> dekhiye, aur neeche <strong>Asli Designs</strong> me dukaan ki real photos bhi. Pasand aaye to seedha WhatsApp par enquiry karein.</p>
         <div class="hero-cta">
           <a class="btn btn-wa" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20latest%20collection%20dekhna%20hai." target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg>
@@ -460,8 +506,9 @@ try{
         </div>
       </div>
       <div class="hero-img">
-        <div class="arch"><img src="media/d00599d69328.jpg" alt="Gold temple necklace set with detailed traditional work, displayed at Kanak Jewels" fetchpriority="high"></div>
-        <div class="hero-price"><span>Asli Design</span><b>Temple Set</b><span>Dukaan se seedha</span></div>
+        <div class="arch"><img src="media/95ee3e637ec9.jpg" alt="Model wearing the gold temple necklace set with matching jhumke and maroon bridal outfit — Kanak Jewels model look" fetchpriority="high"></div>
+        <span class="model-look">Model Look</span>
+        <div class="hero-price"><span>Bridal Special</span><b>Temple Set</b><span>Shaadi ke liye shandaar</span></div>
         <div class="hero-badge"><div class="stars">★★★★★</div><div class="txt">40+ five-star Google reviews</div></div>
       </div>
     </div>
@@ -471,31 +518,36 @@ try{
     <div class="wrap">
       <div class="sec-head reveal">
         <div class="rule"></div>
-        <h2>Hamare <em>Bestsellers</em></h2>
-        <p>Sabse zyada pasand kiye jaane wale designs pehle — taaki aapko poora collection khangalne ki zaroorat na pade. Pasand aaye to ek tap me WhatsApp par enquiry karein.</p>
+        <h2>Our <em>Bestsellers</em></h2>
+        <p class="hindi-sub">Sabse zyada pasand kiye jaane wale designs, model par pehne hue</p>
+        <p>Har set ka look pehle model par dekhiye — phir neeche Asli Designs me usi design ki dukaan wali real photo bhi milegi. Pasand aaye to ek tap me WhatsApp par enquiry karein.</p>
       </div>
       <div class="best-grid">
         <article class="best-card featured reveal">
-          <div class="ph"><span class="best-num">No. 1</span><span class="best-price"><b>₹1,450</b><span>Instagram par</span></span><img src="media/96243aec86eb.jpg" alt="Mint American diamond double-layer necklace set with matching earrings at Kanak Jewels" loading="lazy" decoding="async"></div>
-          <div class="best-body"><span class="tag">Sparkle With Grace</span><h3>American Diamond Set</h3>
+          <div class="ph"><span class="best-num">No. 1</span><span class="best-price"><b>₹1,450</b><span>Instagram par</span></span><span class="model-look">Model Look</span><img src="media/5cc1efe63ab7.jpg" alt="Model wearing the mint American diamond double-layer necklace set with matching earrings — Kanak Jewels model look" loading="lazy" decoding="async"></div>
+          <div class="best-body"><span class="tag">Sparkle With Grace</span><h3>Mint American Diamond Set</h3>
+            <p class="hindi-line">Shaadi aur reception ke liye shandaar look</p>
             <p>Double-layer necklace aur matching earrings — mint shade me anti-tarnish finish ke saath. Ye set hamare Instagram par ₹1,450 me dikhaya gaya hai.</p>
             <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20American%20diamond%20set%20%28jo%20Instagram%20par%20%E2%82%B91%2C450%20me%20dikhaya%20gaya%20hai%29%20ke%20baare%20me%20jaanna%20hai." target="_blank" rel="noopener">WhatsApp par Enquiry Karein</a></div>
         </article>
         <article class="best-card reveal">
-          <div class="ph"><span class="best-num">No. 2</span><img src="media/92955f73eb62.jpg" alt="Emerald double-layer necklace set with matching earrings and maang tika" loading="lazy" decoding="async"></div>
+          <div class="ph"><span class="best-num">No. 2</span><span class="model-look">Model Look</span><img src="media/2c57fb575099.jpg" alt="Model wearing the emerald double-layer necklace set with matching earrings and maang tika — Kanak Jewels model look" loading="lazy" decoding="async"></div>
           <div class="best-body"><span class="tag">Double-Layer Shine</span><h3>Emerald Double-Layer Set</h3>
-            <p>Do layer me emerald-green stones, matching earrings aur tika ke saath — shaadi aur reception look ke liye shandaar.</p>
+            <p class="hindi-line">Hara rang, shahi andaaz</p>
+            <p>Do layer me emerald-green stones, matching earrings aur maang tika ke saath.</p>
             <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2020%20%28Emerald%20Double-Layer%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Price Poochhein</a></div>
         </article>
         <article class="best-card reveal">
-          <div class="ph"><span class="best-num">No. 3</span><img src="media/d18247403664.jpg" alt="American diamond choker necklace set with matching earrings" loading="lazy" decoding="async"></div>
+          <div class="ph"><span class="best-num">No. 3</span><span class="model-look">Asli Photo</span><img src="media/d18247403664.jpg" alt="American diamond choker necklace set with matching earrings — asli photo, Kanak Jewels dukaan se" loading="lazy" decoding="async"></div>
           <div class="best-body"><span class="tag">Festival Favourite</span><h3>AD Choker Set</h3>
+            <p class="hindi-line">Tyohar par chamakne ke liye best choice</p>
             <p>Choker style me chamakdaar drops aur matching earrings — festive outfit ke saath perfect pair.</p>
             <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2010%20%28AD%20Choker%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Price Poochhein</a></div>
         </article>
         <article class="best-card wide reveal">
-          <div class="ph"><span class="best-num">No. 4</span><img src="media/fe3502497985.jpg" alt="Pink American diamond necklace set with matching earrings" loading="lazy" decoding="async"></div>
+          <div class="ph"><span class="best-num">No. 4</span><span class="model-look">Model Look</span><img src="media/f4f8ac79797e.jpg" alt="Model wearing the pink American diamond necklace set with matching earrings — Kanak Jewels model look" loading="lazy" decoding="async"></div>
           <div class="best-body"><span class="tag">Soft &amp; Graceful</span><h3>Pink AD Necklace Set</h3>
+            <p class="hindi-line">Soft pink, graceful look — party ke liye perfect</p>
             <p>Soft pink pendant aur matching earrings — party aur festival, dono ke liye graceful look.</p>
             <a class="ask" href="https://wa.me/919660022092?text=Namaste%2C%20mujhe%20Kanak%20Jewels%20ka%20Design%2012%20%28Pink%20AD%20Necklace%20Set%29%20pasand%20aaya%20hai.%20Iska%20price%20aur%20availability%20bataiye." target="_blank" rel="noopener">Price Poochhein</a></div>
         </article>
@@ -509,6 +561,7 @@ try{
       <div class="sec-head on-alt reveal">
         <div class="rule"></div>
         <h2>Asli Designs — <em>Dukaan Se Seedha</em></h2>
+        <p class="hindi-sub">Model Look ke baad, asli design bhi dekhiye</p>
         <p>Ye saari photos hamari dukaan ke asli designs ki hain — koi sample photo nahi. Jo design pasand aaye, us par tap karke bada dekhein aur WhatsApp par usi design number se enquiry karein.</p>
       </div>
       <div class="gal-grid">
@@ -702,7 +755,7 @@ try{
 
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track" id="marqueeTrack">
-      <span>American Diamond Sets</span><b>◆</b><span>Tiyani Kundan</span><b>◆</b><span>Moissanite Necklaces</span><b>◆</b><span>Oxidised Jewellery</span><b>◆</b><span>Anti-Tarnish Rings</span><b>◆</b><span>Bangles &amp; Bracelets</span><b>◆</b><span>Bridal Designs</span><b>◆</b><span>Silver Replica Danglers</span><b>◆</b>
+      <span>American Diamond Sets</span><b>◆</b><span>Shaadi Special</span><b>◆</b><span>Tiyani Kundan</span><b>◆</b><span>Moissanite Necklaces</span><b>◆</b><span>Har Occasion ke Liye</span><b>◆</b><span>Oxidised Jewellery</span><b>◆</b><span>Anti-Tarnish Rings</span><b>◆</b><span>Bangles &amp; Bracelets</span><b>◆</b><span>Bridal Designs</span><b>◆</b><span>Silver Replica Danglers</span><b>◆</b>
     </div>
   </div>
 
@@ -710,7 +763,8 @@ try{
     <div class="wrap">
       <div class="sec-head reveal">
         <div class="rule"></div>
-        <h2>Hamara <em>Collection</em></h2>
+        <h2>The <em>Collection</em></h2>
+        <p class="hindi-sub">Har category, har occasion ke liye</p>
         <p>Category chunein, design pasand karein — phir ek tap me WhatsApp par price aur availability poochhein. Naye designs ke liye dukaan par bhi aa sakte hain.</p>
       </div>
       <div class="filters" role="group" aria-label="Collection filter">
@@ -779,7 +833,8 @@ try{
     <div class="wrap">
       <div class="sec-head on-alt reveal">
         <div class="rule"></div>
-        <h2>Instagram par <em>Latest Designs</em></h2>
+        <h2>Latest on <em>Instagram</em></h2>
+        <p class="hindi-sub">Naye designs sabse pehle yahin aate hain</p>
         <p>Hamare Instagram <strong>@tandon.raksha</strong> par naye designs sabse pehle aate hain. Neeche kuch recent posts dekhiye — pasand aaye to screenshot WhatsApp par bhej dijiye.</p>
       </div>
       <div class="insta-grid">
@@ -817,7 +872,7 @@ try{
         </div>
         <div class="craft-copy reveal">
           <div class="rule"></div>
-          <h2>Karigari jo <em>dikhe,</em> daam jo <em>saaf</em> ho</h2>
+          <h2>Craftsmanship jo <em>dikhe,</em> daam jo <em>saaf</em> ho</h2>
           <p>Har design me wohi detailing jo asli jewellery ko khaas banati hai — kundan ki safai, stones ki setting aur finish ki chamak. Isiliye Kanak Jewels ka look shahi hai, par daam imaandaar.</p>
           <div class="craft-list">
             <div class="craft-item"><span class="n">01</span><div><h3>Hand-Finished Look</h3><p>Temple work, kundan aur stone setting me bareek detailing — paas se dekho to bhi premium lage.</p></div></div>
@@ -842,8 +897,8 @@ try{
     <div class="wrap">
       <div class="sec-head reveal">
         <div class="rule"></div>
-        <h2>Kanak Jewels hi <em>Kyun?</em></h2>
-        <p>Shastri Nagar ke customers humein isiliye pasand karte hain —</p>
+        <h2>Why <em>Kanak Jewels?</em></h2>
+        <p class="hindi-sub">Shastri Nagar ke customers humein isiliye pasand karte hain</p>
       </div>
       <div class="why-grid">
         <div class="why-item reveal"><span class="n">01</span><div><h3>Beautiful Designs</h3><p>Bridal se daily wear tak, har taste ke liye chune hue designs.</p></div></div>
@@ -865,8 +920,8 @@ try{
     <div class="wrap">
       <div class="sec-head on-alt reveal">
         <div class="rule"></div>
-        <h2>Har <em>Occasion</em> ke Liye</h2>
-        <p>Dulhan se lekar guest tak, festival se daily wear tak.</p>
+        <h2>For Every <em>Occasion</em></h2>
+        <p class="hindi-sub">Dulhan se lekar guest tak, festival se daily wear tak</p>
       </div>
       <div class="occ-grid">
         <div class="occ-item reveal"><img src="media/d00599d69328.jpg" alt="Gold temple bridal necklace set at Kanak Jewels" loading="lazy" decoding="async"><div class="shade"></div>
@@ -885,7 +940,7 @@ try{
         <div class="gift-img"><img src="media/fe3502497985.jpg" alt="Pink American diamond necklace set with matching earrings — a graceful gift" loading="lazy" decoding="async"></div>
         <div class="gift-copy">
           <div class="rule"></div>
-          <h2>Kisi khaas ke liye <em>khaas tohfa</em></h2>
+          <h2>Gifting — kisi khaas ke liye <em>khaas tohfa</em></h2>
           <p>Jewellery se behtar tohfa kya hoga? Pendant necklace, jhumke, ring ya poora set — jis ke liye lena hai, uske style ke hisaab se design chunne me hum madad karenge. WhatsApp par bas occasion bata dijiye, hum pasand ke designs bhej denge.</p>
           <div class="gift-occ">
             <span>Shaadi ka tohfa</span><span>Festival gift</span><span>Birthday surprise</span>
@@ -903,8 +958,8 @@ try{
     <div class="wrap">
       <div class="sec-head reveal">
         <div class="rule"></div>
-        <h2>Dukaan par <em>Aayein</em></h2>
-        <p>Design haath me lekar dekhne ka maza hi alag hai.</p>
+        <h2>Visit Us — dukaan par <em>aayein</em></h2>
+        <p class="hindi-sub">Design haath me lekar dekhne ka maza hi alag hai</p>
       </div>
       <div class="visit-grid">
         <div class="visit-card reveal">
@@ -928,6 +983,14 @@ try{
           <iframe src="https://www.google.com/maps?q=Kanak+Jewels+Shop+No.+10+Shastri+Nagar+Post+Office+Jaipur+302016&amp;output=embed" title="Kanak Jewels location map — Shastri Nagar, Jaipur" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
       </div>
+      <figure class="shop-front reveal">
+        <img src="media/ade2b738e07c.jpg" alt="Kanak Jewels dukaan ka asli front — laal KANAK JEWELS board ke saath, Shastri Nagar Post Office ke saamne, Jaipur" loading="lazy" decoding="async">
+        <div class="shade" aria-hidden="true"></div>
+        <figcaption>
+          <b>Hamari Dukaan — <em>Shastri Nagar</em></b>
+          <span>Laal KANAK JEWELS board dekh kar pehchan lein — Shop No. 10, Post Office ke bilkul saamne. Aaiye, designs haath me lekar dekhiye.</span>
+        </figcaption>
+      </figure>
     </div>
   </section>
 </main>
@@ -936,7 +999,8 @@ try{
   <div class="wrap">
     <div class="fbrand">Kanak Jewels</div>
     <div class="fsub">Shastri Nagar · Jaipur</div>
-    <p>American Diamond Sets · Tiyani Kundan · Oxidised Jewellery · Anti-Tarnish Rings · Bangles · Bridal Designs<br>
+    <p>Shahi chamak, har occasion ke liye — bina sone ke daam ke.<br>
+    American Diamond Sets · Tiyani Kundan · Oxidised Jewellery · Anti-Tarnish Rings · Bangles · Bridal Designs<br>
     Shop No. 10, Shastri Nagar Post Office ke Saamne, Jaipur — 302016<br>
     <a href="tel:+919660022092">96600 22092</a> · <a href="https://www.instagram.com/tandon.raksha/" target="_blank" rel="noopener">Instagram @tandon.raksha</a></p>
   </div>
